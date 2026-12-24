@@ -111,7 +111,7 @@ Secondary navigation:
 - **Ambiguous current scope**: user acts in the wrong tenant; P0 if another tenant's data renders.
 - **Same links in top bar and sidebar**: doubles scanning. P2.
 - **20+ ungrouped sidebar items, settings among work objects**: an IA problem styled as layout. P2.
-- **Decorative chrome** (glass sidebar, gradient active pill, side-stripe active item): banned by [craft-rules.md](../../craft-rules.md). P1.
+- **Decorative chrome** (glass sidebar, gradient active pill, decorative side-stripe active item): use [craft-rules.md](../../craft-rules.md), especially rule 1 for active-item rails. Flag repeated decorative rails even when contrast passes (P2 visual issue, unless the agreed project requirement or a functional failure warrants higher severity). Do not remove necessary focus, meaningful navigation-tree cues or deliberately inherited system patterns.
 
 ## Coverage additions
 

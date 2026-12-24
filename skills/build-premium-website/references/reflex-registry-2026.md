@@ -71,6 +71,10 @@ The exception applies to the justified register, not to every fashionable patter
 
 Compare [current evidence](visual-evidence-2026-12.md): state accents used for conflicting meanings, color added equally to every surface, decorative layers and tiny low-priority metadata compressing meaningful content, and repeated neutral-ledger + single-accent direction despite different briefs. These are community/local observations plus plausible hypotheses, not newly established prevalence. Mark a candidate only with screenshot/context and compare counterexamples; do not count it toward the intervention thresholds until a traceable repeated cross-output sample supports promotion. A visibly misleading or inaccessible state remains a defect under existing gates regardless of frequency.
 
+### Owner-specific motif to review (2026-12-24)
+
+The owner explicitly rejects decorative colored vertical rails on active navigation, selected rows and warning/status cards. Review rendered default/selected/warning states for repeated stripe motifs, including pseudo-elements or inset shadows that evade CSS-border scans. Apply craft rule 1 in new designs; do not count this personal preference as an empirical 2026 prevalence finding. Legitimate structural edges, focus, trees, data encodings and required inherited patterns retain their purpose. Contrast passing does not establish that a repeated decorative rail is tasteful.
+
 ## Annual refresh
 
 Review this registry at least once per calendar year and whenever generator defaults materially shift.

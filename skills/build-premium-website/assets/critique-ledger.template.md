@@ -65,6 +65,7 @@ Fill every row from the rendered screenshots at each tested width, not from inte
 | SW-01 | Number row: 2+ big numerals with small labels side by side (craft ban 4) |  |  |
 | SW-02 | Uppercase eyebrow/kicker above most sections; decorative 01/02/03 (bans 6-7) |  |  |
 | SW-03 | Identical card grid, card stack, or nested cards (bans 5, 11) |  |  |
+| SW-17 | Decorative vertical colored accents on selected nav/rows, cards, warnings/status (craft rule 1); inspect rendered repeated motifs, not border CSS alone. Justify meaningful data/tree/structural/focus or inherited-system edges; verify semantic alternatives and visible focus. |  |  |
 | SW-04 | Section order: list each section's job in order. PRESENT if it reads hero → benefits/features → steps → pricing → FAQ → CTA band (or a subset in that order) without a content-driven merge or reorder, or if the product's real output never appears |  |  |
 | SW-05 | Connector em-dashes in visible copy (max 1 per page), count: |  |  |
 | SW-06 | Copy: list every heading in order. PRESENT if more than two share one grammatical template, or any AI-tone word, three-beat line, repeated fact, or brief-echo lede appears |  |  |

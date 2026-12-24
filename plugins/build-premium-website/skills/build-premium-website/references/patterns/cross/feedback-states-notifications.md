@@ -52,7 +52,7 @@ Compact in cards, tables, modals; large for a full page (PatternFly).
 
 **Toast**: status icon + message (1–2 lines) → at most one action (Undo, View) → close button. Newest on top, at most 3 visible (convention; Atlassian stacks newest first). One consistent corner.
 
-**Inline alert / banner**: severity icon + title + body → up to 2 actions (Atlassian caps flags at two) → dismiss only if non-critical. Severity carried by icon and wording, not a colored side stripe (craft ban).
+**Inline alert / banner**: severity icon + title + body → up to 2 actions (Atlassian caps flags at two) → dismiss only if non-critical. Severity carried by meaningful icon and wording (plus purposeful tint as applicable), not a decorative colored side rail (craft rule 1). Preserve accessible semantic/status indicators and visible focus.
 
 **Undo**: the action applies optimistically and commits after the window, or soft-deletes to a Trash/Archive with Restore. The toast states scope ("3 conversations archived · Undo"). After the toast leaves, a persistent recovery path remains. Ctrl/Cmd+Z works where the app keeps an undo stack.
 
