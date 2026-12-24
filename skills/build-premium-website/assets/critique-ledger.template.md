@@ -52,7 +52,7 @@ VC-04 palette/finish evidence (when relevant): role/section/state/effective fore
 
 Independent reviewer, inputs withheld, first read/job, top template-like issues, affected regions, trade-offs, and revised matched evidence:
 
-- Compared reference pixels/regions, salient elements, materially unexplained gap or context-specific alternative per applicable axis:
+- Compared reference pixels/regions (preselected bar), salient elements, distance to target (materially unexplained gap or context-specific alternative) per applicable axis; describe specific needed revision, then recapture same state. If still generic, note reopened study/missing research lane and stop reason:
 - `REFERENCE BAR`: `MET | BELOW | UNVERIFIED` (visual craft, not aesthetic resemblance or an objective human-research claim):
 - Entry → decision → result/recovery matched interaction evidence:
 

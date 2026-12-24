@@ -97,7 +97,7 @@ Libraries' default looks are exactly the template look the reflex registry flags
 
 ## Contemporary product decisions
 
-The optional [December 2026 visual evidence snapshot](visual-evidence-2026-12.md) documents primary release/design cases (Linear, Notion, Shopify, Apple and Google) with evidence limits and current anecdotal hypotheses. Re-check direct visuals and dates when relevant; use them as a starting point, not a preset or a substitute for project-specific task references.
+The optional [December 2026 visual evidence snapshot](visual-evidence-2026-12.md) documents a deliberately varied selection of primary release/design cases (Linear, Notion, Shopify, Apple and Google) with evidence limits and current anecdotal hypotheses. Re-check direct visuals and dates when relevant; use them as a starting point, not a preset or a substitute for project-specific task references. For high-freedom work use [autonomous reference discovery](reference-discovery.md), search multiple newly relevant publishers and adjacent analogues rather than repeatedly reading this library.
 
 ## Galleries and flow libraries (reference research)
 

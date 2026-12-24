@@ -8,7 +8,7 @@ Use for materially new/revised visual systems, palette/theme work, aesthetic aud
 
 Start with the same real record/message/asset used in the composition study. Name the feeling relevant to its task (calm while reconciling, confidence before approving, play when exploring), what should attract attention, and an actual evidence source: product/brand identity, material, authored content, platform/task constraints, or established design conventions. Do not invent a provenance story from generic "ink", "stone", "AI purple", or a fashionable named theme. A neutral/monochrome product palette may be right; a vibrant UI may be right. Generic color replacement (purple → blue → teal → terracotta → beige) without content/role change is not art direction.
 
-Before committing tokens, compare a primary viewport and high-risk state using at least two bounded color/finish alternatives (reuse the existing styled studies, not new full sites). Map only roles that exist:
+Before committing tokens, compare a primary viewport and high-risk state using the bounded visual studies from [reference discovery](reference-discovery.md) (reuse them; no new full sites). For a palette-only local change, compare only affected color/finish alternatives in surrounding context. Map only roles that exist:
 
 - Canvas/background, raised/inset/overlay/selected surfaces, dividers and boundaries; distinguish navigational chrome from working content.
 - Primary/secondary/muted text, link/action, focus, selection, disabled, hover/pressed and visited as applicable. Color emphasis must preserve hierarchy, not merely add saturation.

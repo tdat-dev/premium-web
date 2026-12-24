@@ -73,7 +73,7 @@ Compare [current evidence](visual-evidence-2026-12.md): state accents used for c
 
 ### Owner-specific motif to review (2026-12-24)
 
-The owner explicitly rejects decorative colored vertical rails on active navigation, selected rows and warning/status cards. Review rendered default/selected/warning states for repeated stripe motifs, including pseudo-elements or inset shadows that evade CSS-border scans. Apply craft rule 1 in new designs; do not count this personal preference as an empirical 2026 prevalence finding. Legitimate structural edges, focus, trees, data encodings and required inherited patterns retain their purpose. Contrast passing does not establish that a repeated decorative rail is tasteful.
+The owner has repeatedly rejected comparative improvements as still too simple, dated and AI-like (local feedback, not a population-level claim). When relevant projects converge on the same safe neutral-ledger composition, type treatment and accent roles, broaden research and compare distinct visual language studies rather than invert hue bans. The owner explicitly rejects decorative colored vertical rails on active navigation, selected rows and warning/status cards. Review rendered default/selected/warning states for repeated stripe motifs, including pseudo-elements or inset shadows that evade CSS-border scans. Apply craft rule 1 in new designs; do not count this personal preference as an empirical 2026 prevalence finding. Legitimate structural edges, focus, trees, data encodings and required inherited patterns retain their purpose. Contrast passing does not establish that a repeated decorative rail is tasteful.
 
 ## Annual refresh
 
