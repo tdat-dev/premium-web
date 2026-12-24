@@ -46,7 +46,7 @@ Elsewhere: members table, invites, and ownership transfer → [auth-onboarding-a
 
 ## Behavior and states
 
-- Effective permission = union of role, group, and resource grants; highest grant wins (GitHub model). Show the source of each grant so users can explain their access.
+- Effective permission must follow the actual backend policy. Additive grants/highest-grant-wins is only one model; explicit denies, resource attributes, tenant scope, inheritance, and separation of duties may override grants. Display explainable reasons from the policy, never infer access from the visual role label. Test allow and deny at the server/API for in-scope read/write/export operations with isolated test accounts. A hidden button is not authorization.
 - Inheritance: inherited entries show locked with a parent link; edit them on the parent. "Stop inheriting" is explicit and confirmed with consequences.
 - Link access changes show impact before saving: "Anyone with the link can view. 3 people have opened this link."
 - Lowering your own access: confirm with "You'll lose access to <resource> immediately".

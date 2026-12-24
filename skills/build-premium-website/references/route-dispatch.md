@@ -27,6 +27,10 @@ Edge rules:
 
 After choosing `DASHBOARD_PRODUCT` or `HYBRID`, classify the product archetype with [patterns/index.md](patterns/index.md) by the user's primary repeated job, not the industry. Record one primary and at most two secondary archetypes. The archetype selects default shell, screen set, signature patterns, and archetype anti-patterns; it never changes the route gate. Re-classify when rendered evidence shows the primary repeated job differs from the one recorded.
 
+## Optional product modifier: ENTERPRISE_WORKSPACE
+
+Apply when the scoped task crosses connected business modules, actor handoffs, or tenant boundaries. A single CRUD screen or marketing page does not qualify by name alone. Keep the product route and archetype; read [enterprise-workspace.md](enterprise-workspace.md) for the additional artifact and verification. On a truly local visual fix, consult only the affected workspace invariant; do not expand the build into an app-wide audit.
+
 ## Choose the work mode independently
 
 | Work mode | Use when | Mandatory behavior |

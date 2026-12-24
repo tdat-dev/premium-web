@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "notice": "Synthetic test-only data. No production endpoints, credentials or personal data.",
+  "asOf": "2026-12-01",
+  "tenants": ["t-a", "t-b"],
+  "actors": [
+    {"id":"seller-a","tenant":"t-a","role":"seller"},
+    {"id":"approver-a","tenant":"t-a","role":"approver"},
+    {"id":"admin-a","tenant":"t-a","role":"admin"},
+    {"id":"viewer-a","tenant":"t-a","role":"viewer"},
+    {"id":"seller-b","tenant":"t-b","role":"seller"}
+  ],
+  "grants": {
+    "seller":["read:customer","assign:customer","read:order","create:order","submit:order","read:invoice"],
+    "approver":["read:order","read:invoice","approve:order","pay:invoice","submit:order"],
+    "admin":["read:member","role:member"],
+    "viewer":["read:customer","read:order","read:invoice","read:member"]
+  },
+  "customers":[
+    {"id":"c-101","tenant":"t-a","name":"Mây Tre Hà Nội","due":"2026-11-28","assignee":"seller-a","version":1},
+    {"id":"c-102","tenant":"t-a","name":"Đông Phong","due":"2026-12-15","assignee":"seller-a","version":1},
+    {"id":"c-201","tenant":"t-b","name":"Nam Hòa","due":"2026-11-18","assignee":"seller-b","version":1}
+  ],
+  "orders":[
+    {"id":"o-101","tenant":"t-a","customer":"c-101","creator":"seller-a","state":"draft","quantity":2,"unitPrice":150000,"total":300000,"version":1},
+    {"id":"o-102","tenant":"t-a","customer":"c-102","creator":"approver-a","state":"submitted","quantity":1,"unitPrice":90000,"total":90000,"version":1},
+    {"id":"o-201","tenant":"t-b","customer":"c-201","creator":"seller-b","state":"submitted","quantity":3,"unitPrice":20000,"total":60000,"version":1}
+  ],
+  "invoices":[
+    {"id":"i-101","tenant":"t-a","order":"o-101","amount":300000,"paid":0,"state":"pending","version":1},
+    {"id":"i-201","tenant":"t-b","order":"o-201","amount":60000,"paid":0,"state":"pending","version":1}
+  ],
+  "members":[
+    {"id":"m-101","tenant":"t-a","actor":"seller-a","role":"seller","protected":false,"version":1},
+    {"id":"m-102","tenant":"t-a","actor":"admin-a","role":"admin","protected":true,"version":1},
+    {"id":"m-103","tenant":"t-a","actor":"viewer-a","role":"viewer","protected":false,"version":1},
+    {"id":"m-201","tenant":"t-b","actor":"seller-b","role":"seller","protected":false,"version":1}
+  ]
+}

@@ -39,6 +39,11 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 | --- | --- |
 |  |  |
 
+## Enterprise workspace (only when modifier applies)
+
+- Scoped cross-module journey, actors, tenant boundaries: see `assets/enterprise-workspace.template.md` for the separate handoff and evidence record.
+- Persist or update the project design contract rather than inventing a new design system.
+
 ## Fact, claim, and source map
 
 | ID | Fact or proposed claim | Source type | Source locator | Confidence | Allowed use |

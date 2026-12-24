@@ -12,6 +12,8 @@ The skill routes each request to the contract that matches the work:
 - **Dashboards and product UI:** applications, admin and operational interfaces, tables, forms, charts, navigation, permissions, data semantics, and loading, empty, error, partial, stale, and success states.
 - **Hybrid journeys:** websites that move from acquisition or storytelling into signup, onboarding, authenticated product work, account, or billing without letting visual spectacle damage product clarity.
 
+The optional **ENTERPRISE_WORKSPACE** modifier extends product journeys across connected modules, actor handoffs, or tenant boundaries with effective policy verification and persistent project design memory. See [workspace benchmark](skills/build-premium-website/references/workspace-benchmark.md) and run `node skills/build-premium-website/scripts/validate-workspace-fixture.mjs` to check synthetic scenario invariants (not a live application or AI benchmark).
+
 All three routes retain the same anti-template, accessibility, responsive, browser-evidence, performance, and independent creative-review gates.
 
 Under every route sits a human-factors layer distilled from NN/g, Laws of UX, W3C WCAG 2.2, Baymard, GOV.UK, MeasuringU, and the Google PAIR and Microsoft HAX guidelines: how people perceive, scan, remember, decide, trust, and physically operate an interface; an automated and manual WCAG 2.2 AA check; and evidence levels that keep simulated reviews from being reported as user research.

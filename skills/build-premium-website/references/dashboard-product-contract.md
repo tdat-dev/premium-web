@@ -2,6 +2,8 @@
 
 Apply this contract to `DASHBOARD_PRODUCT` and to the dashboard/product side of `HYBRID`. The primary outcome is completing a repeatable task, navigating an application, manipulating data, configuring a system, or monitoring operational state. Task continuity, state legibility, and predictable controls outrank spectacle.
 
+For cross-module or tenant-sensitive journeys, apply the [enterprise workspace modifier](enterprise-workspace.md). A permission matrix is a rendering aid, not proof of server enforcement. Use sandbox-only mutations and report blocked or unavailable integration evidence explicitly. An existing, legible product typeface or platform convention is preferred to novelty when it preserves scan and locale coverage; justify any exception under the enforcement contract.
+
 ## Journey, actor, and state lock
 
 Complete [product-journey-state-matrix.template.md](../assets/product-journey-state-matrix.template.md) for every changed primary journey. Complete [dashboard-data-contract.template.md](../assets/dashboard-data-contract.template.md) for every changed table, chart, KPI, data-driven control, or operational summary.
@@ -172,6 +174,7 @@ Report `DASHBOARD_PRODUCT GATE: MET` only when rendered evidence proves all appl
 7. Responsive layouts preserve essential tasks, actions, relationships, and data across topology changes, zoom, localization, and virtual-keyboard conditions where applicable.
 8. Motion does not delay tasks and reduced-motion/runtime-failure behavior preserves operation; every supported theme has complete state and contrast evidence.
 9. The recorded archetype's adopted signature patterns have rendered evidence, and every archetype anti-pattern from the loaded pattern files is absent or carried as a recorded exception.
-10. No route-specific P0 or P1-N remains and every retained P1-P has external ownership.
+10. When ENTERPRISE_WORKSPACE applies, its cross-module, permission, and tenant evidence is met (or scoped out with a concrete reason).
+11. No route-specific P0 or P1-N remains and every retained P1-P has external ownership.
 
 Otherwise report `DASHBOARD_PRODUCT GATE: NOT MET`, list the failed numbered conditions, and apply the overall status from the anti-slop enforcement contract.
