@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 ByteWaker. Part of the `build-premium-website` skill. See LICENSE and NOTICE at the repository root.
 
-This file is the visual-craft authority for `LANDING_BRAND` and `HYBRID`, and the typography/color/motion authority for `DASHBOARD_PRODUCT`. Load it in full before designing or critiquing any surface. Rules here are floors and bans, not taste suggestions; a violation is at least a `P1` defect under the enforcement contract unless a recorded exception in the decision record justifies it.
+This file is the floor and ban authority for `LANDING_BRAND` and `HYBRID`, and for applicable typography/color/layout/motion on `DASHBOARD_PRODUCT`. [Visual direction](visual-direction.md) supplies positive creative evidence; passing these floors is not evidence of distinctiveness or taste. Load it in full before designing or critiquing any surface. Rules here are floors and bans, not taste suggestions; a violation is at least a `P1` defect under the enforcement contract unless a recorded exception in the decision record justifies it.
 
 When the host agent has a richer interactive design skill available (for example a dedicated craft skill with palette or detector scripts), it may use those tools for execution, but this file remains the acceptance authority, and cross-AI installs without such tools must apply it directly.
 
@@ -20,23 +20,23 @@ When the host agent has a richer interactive design skill available (for example
 
 ### Type casting (before any typography rule below)
 
-Fonts are the strongest single AI fingerprint. The model's "tasteful" reflex picks rotate within one small set; cycling inside it is still slop.
+Unexamined font casting is a common visual-template signal. The model's "tasteful" reflex picks may rotate within one small set; cycling inside it does not prove art direction. The issue is unsupported visual choice, not a familiar typeface used deliberately for repeated tasks.
 
-**Reflex-reject list: never cast these on greenfield work** (they are training-data defaults, not choices): Fraunces, Newsreader, Lora, Crimson (all variants), Playfair Display, Cormorant (all variants), Syne, IBM Plex (all), Space Mono, Space Grotesk, Inter, DM Sans, DM Serif (all), Outfit, Plus Jakarta Sans, Instrument Sans, Instrument Serif. An existing brand that already ships one keeps it (identity preservation); everything else looks further.
+**Reflex-reject list for greenfield identity-led display casting** (unchecked training-data defaults, not choices): Fraunces, Newsreader, Lora, Crimson (all variants), Playfair Display, Cormorant (all variants), Syne, IBM Plex (all), Space Mono, Space Grotesk, Inter, DM Sans, DM Serif (all), Outfit, Plus Jakarta Sans, Instrument Sans, Instrument Serif. An existing brand that already ships one keeps it (identity preservation). For repeat-task product UI, including the product side of HYBRID, familiar UI/data faces from this list or a system stack are legitimate with a specific scan, numeral, locale, performance or existing-system reason and rendered coverage; do not force exotic type for novelty. A familiar font is a review signal, never evidence of visual failure by itself.
 
 **Casting procedure (record it in the decision record):**
-1. Write three concrete brand-voice words, physical-object words ("mộc, chậm, đằm"), never "modern/elegant".
-2. Name the fonts you'd reach for by reflex; if any is on the list above, discard it explicitly.
-3. Cast for the brand as a *physical object* (a tea-wrapper label, a 1970s manual, a shop receipt), browsing a real catalog when web access exists.
-4. Cross-check: if the final pick equals the initial reflex, restart. "Elegant" is not automatically serif; "technical" is not automatically mono.
+1. For identity-led display type, write three concrete brand-voice words or physical-object words ("mộc, chậm, đằm"), never "modern/elegant". For product UI first define the actual data, reading and control roles.
+2. Name the fonts you'd reach for by reflex. For greenfield identity-led display type discard list entries unless justified by an existing identity. For product UI compare a practical standard candidate with an alternative; keep the stronger task fit rather than discarding it merely for familiarity.
+3. Cast for identity as a *physical object* (a tea-wrapper label, a 1970s manual, a shop receipt), browsing a real catalog when web access exists; cast for product roles using representative data and long/localized content.
+4. Cross-check: if identity-led display casting simply returns the initial reflex, restart; for product record the evidence from the role-specific comparison. "Elegant" is not automatically serif; "technical" is not automatically mono.
 5. **Language coverage is a casting gate**: verify the chosen faces actually cover the content language (e.g. full Vietnamese diacritics at display weights, rendered, not assumed) before locking.
 
 ### Typography
 
-- Body line length 65–75ch.
+- Long-form body prose targets 65–75ch; this is not a width rule for labels, form cells, data columns or task instructions with different read models.
 - Section-heading size ceiling: `clamp()` max ≤ 6rem. A page of shouting headings designs nothing. Exception, one per page: the hero display moment on `LANDING_BRAND`/`HYBRID` is sized as composition under Gate C of [ambition-gates.md](ambition-gates.md) (viewport-scale, overflow tested); the ceiling returns for everything after it. Letter-spacing floor on display type: ≥ -0.04em.
 - Pair typefaces on a contrast axis (serif + sans, geometric + humanist) or use one family in multiple weights. Never pair two similar-but-not-identical faces.
-- `text-wrap: balance` on h1–h3; `text-wrap: pretty` on long prose.
+- Use `text-wrap: balance` on multi-line editorial/display h1–h3 and `text-wrap: pretty` on long prose. Preserve deliberate single-line or stable-width product heading behavior when that supports scan and layout.
 - Display and heading type is roman (`font-style: normal`). Italic display headers are a generation tell.
 - Test real heading copy at every planned breakpoint; overflowing headlines are a `P1`, fixed by reducing the clamp max or rewriting copy. The viewport is part of the design.
 
@@ -78,6 +78,6 @@ Match-and-refuse. If about to produce any of these, rewrite the element with a d
 
 ## Saturated-look calibration
 
-Current AI-generated design clusters around four looks that appear regardless of brief: (a) warm cream background + high-contrast serif display + terracotta accent; (b) near-black background + one acid-green or vermilion accent; (c) broadsheet layout with hairline rules, zero radius, dense columns; (d) cool or warm neutral body with a single terracotta / rust / clay / burnt-orange accent justified by "soil", "brick", or "clay", the default "tasteful" accent across every category. When one look is banned, agents migrate to the next safe accent: ink-blue/indigo (RR-19) and amber/honey (RR-20) are the current substitutes. Treat any single-accent-on-neutral scheme as a reflex until the decision record names a client-only source and the run log shows it differs from recent runs. All three are legitimate when the brief demands them; none may be chosen as a default. If the brief pins the direction, the brief wins, including when it asks for one of these.
+Current AI-generated design clusters around four looks that appear regardless of brief: (a) warm cream background + high-contrast serif display + terracotta accent; (b) near-black background + one acid-green or vermilion accent; (c) broadsheet layout with hairline rules, zero radius, dense columns; (d) cool or warm neutral body with a single terracotta / rust / clay / burnt-orange accent justified by "soil", "brick", or "clay", the default "tasteful" accent across every category. When one look is banned, agents migrate to the next safe accent: ink-blue/indigo (RR-19) and amber/honey (RR-20) are the current substitutes. Treat any identity-led single-accent-on-neutral scheme as a reflex until the decision record names a client-only source and the run log shows it differs from recent runs. In repeat-task product work, a neutral shared canvas may be an intentional functional choice: record the information roles and route comparison, and test whether emphasis, selection, state, density and task-specific anchor are legible. Do not impose novelty solely to avoid an aesthetic family. All four are legitimate when the brief demands them; none may be chosen as a default. If the brief pins the direction, the brief wins, including when it asks for one of these.
 
-**Category-reflex check, two orders.** First order: if the theme and palette are guessable from the product category alone, it is the first training-data reflex: rework. Second order: if the aesthetic family is guessable from category-plus-avoidance ("fintech but not navy-gold → terminal dark"), it is the reflex one tier deeper: rework again. Record both checks in the decision record for greenfield work. Cross-check chosen directions against [reflex-registry-2026.md](reflex-registry-2026.md) for dated pattern signals.
+**Category-reflex check, two orders.** First order: if an identity-led theme and palette are guessable from the product category alone, it is the first training-data reflex: rework. In product UI, inspect the visible task and semantic color fit first; a functional conventional palette alone is not a failure. Second order: if identity-led styling is guessable from category-plus-avoidance ("fintech but not navy-gold → terminal dark"), it is the reflex one tier deeper: rework again. A product surface using the same substitution without a domain/task rationale also needs rework. Record both checks in the decision record for greenfield work. Cross-check chosen directions against [reflex-registry-2026.md](reflex-registry-2026.md) for dated pattern signals.

@@ -295,7 +295,7 @@ decision: ACCEPTED|REJECTED
 
 ## 13. Objective production gates
 
-Creative scores never compensate for these gates:
+Creative scores never compensate for these gates. The positive visual-craft verdict defined by [visual-direction.md](visual-direction.md) remains separate from production status (a material truth, accessibility, or journey defect still follows its existing severity).
 
 1. **Truth and rights:** public claims are sourced; asset provenance/rights and required disclosures are known.
 2. **Primary journey:** the main action and essential comprehension work in the rendered product.

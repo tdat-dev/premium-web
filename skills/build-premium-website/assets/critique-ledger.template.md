@@ -34,6 +34,22 @@
 | Performance and runtime failure |  |  |  |
 | Reflex-registry signals |  |  |  |
 
+## Positive visual-craft review (substantial visual work; applicable subset for LOCAL_CHANGE)
+
+Use [visual-direction.md](../references/visual-direction.md), not a source-only or stylistic checklist. Record actual screenshots/state/region and outcomes; missing render evidence is UNVERIFIED. Keep this judgment distinct from the production gate and Slop sweep.
+
+| Axis | Screenshot, state and region | Intended vs observed outcome | ACHIEVED / REVISE / UNVERIFIED / N/A | Targeted revision and after evidence |
+| --- | --- | --- | --- | --- |
+| VC-01 Composition & focal hierarchy | | | | |
+| VC-02 Grid, grouping & optical balance | | | | |
+| VC-03 Typography & information roles | | | | |
+| VC-04 Color, shape & materiality | | | | |
+| VC-05 Content rhythm & useful density | | | | |
+| VC-06 Domain expression & detail | | | | |
+| VC-07 Cross-state coherence & finish | | | | |
+
+Independent reviewer, inputs withheld, first read/job, top template-like issues, affected regions, trade-offs, and revised matched evidence:
+
 ## Slop sweep (required on every render pass)
 
 Fill every row from the rendered screenshots at each tested width, not from intent or source. `PRESENT` rows become defects below. A row cannot be marked `ABSENT` without naming where you looked.
@@ -50,7 +66,7 @@ Fill every row from the rendered screenshots at each tested width, not from inte
 | SW-14 | Parallel-column filler, decorative diagrams, scroll-reveal on most blocks, stub navigation, sparkle AI glyph, zigzag rows + closing CTA band (bans 5, 13, 14, 15) |  |  |
 | SW-07 | Unsourced proof: popularity badge, stat, quote, logo, "trusted by" (ban 10) |  |  |
 | SW-08 | Fixtures (and derived statuses computed from them): read ten records end to end. PRESENT if any field contradicts another (note vs reason, dates out of order, person changes mid-history, totals do not sum) or anything reads as placeholder |  |  |
-| SW-09 | Palette equals category reflex or saturated look (a)-(d); reject-list or reflex font |  |  |
+| SW-09 | Palette equals category reflex or saturated look (a)-(d); reject-list display casting or unsupported reflex font (conventional product roles may be justified by rendered task fit) |  |  |
 | SW-10 | Generated image posing as client work, reused, or uncanny (ban 12) |  |  |
 | SW-11 | Content hidden or covered when JS/animation fails; text under scrims or overlays |  |  |
 | SW-12 | Narrowest width: every primary action reachable, charts/tables legible; `render-check` counts all 0 or dispositioned, including the slop signals (scroll_animated, nested_boxes, emoji_icons, warm_neutral_body) |  |  |
@@ -129,6 +145,7 @@ Cognitive walkthrough: for each step, the four answers (right goal? control noti
 - `HYBRID CROSS-SURFACE GATE`: `MET | NOT MET | NOT APPLICABLE`
 - Objective production gate: `BLOCKED | NOT PRODUCTION READY | PRODUCTION GATE MET`
 - Creative artifact package complete: `YES | NO`
+- `VISUAL DIRECTION`: `ACHIEVED | CLEAN BASELINE | REVISE | UNVERIFIED | NOT APPLICABLE` (advisory; production status unchanged)
 - AI status: `BLOCKED | IMPLEMENTATION INCOMPLETE | NOT PRODUCTION READY | PRODUCTION GATE MET | CREATIVE REVIEW READY`
 - External release decision: `NOT REQUESTED | RELEASE READY WITH ACCEPTED RISKS | RELEASE READY`
 - Next actions:

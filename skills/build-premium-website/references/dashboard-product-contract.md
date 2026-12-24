@@ -1,6 +1,6 @@
 # Dashboard and product contract
 
-Apply this contract to `DASHBOARD_PRODUCT` and to the dashboard/product side of `HYBRID`. The primary outcome is completing a repeatable task, navigating an application, manipulating data, configuring a system, or monitoring operational state. Task continuity, state legibility, and predictable controls outrank spectacle.
+Apply this contract to `DASHBOARD_PRODUCT` and to the dashboard/product side of `HYBRID`. The primary outcome is completing a repeatable task, navigating an application, manipulating data, configuring a system, or monitoring operational state. Task continuity, state legibility, and predictable controls outrank spectacle. Substantial visual work must also demonstrate positive craft per [visual-direction.md](visual-direction.md) rather than only passing functional and anti-slop checks. Familiar application patterns and standard task typography may be the right choice; require coherent hierarchy, alignment, data density, shape/material roles, domain anchors and finish, not forced display-font novelty, media or landing-page effects.
 
 For cross-module or tenant-sensitive journeys, apply the [enterprise workspace modifier](enterprise-workspace.md). A permission matrix is a rendering aid, not proof of server enforcement. Use sandbox-only mutations and report blocked or unavailable integration evidence explicitly. An existing, legible product typeface or platform convention is preferred to novelty when it preserves scan and locale coverage; justify any exception under the enforcement contract.
 

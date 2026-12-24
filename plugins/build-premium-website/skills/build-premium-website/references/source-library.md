@@ -63,7 +63,7 @@ Rules for using it:
 
 ## Design systems: which one to read for which component
 
-Read the system whose users resemble yours. Borrow behavior and reasoning, never the visual identity.
+Read the system whose users resemble yours. Borrow behavior and reasoning, never the visual identity. For positive visual craft, use actual same-task rendered product or brand references to observe region-level mechanisms per [visual-direction.md](visual-direction.md); a system's fame does not make its aesthetic an appropriate default.
 
 | Need | Strongest reference |
 | --- | --- |
@@ -129,7 +129,7 @@ Use flows (Mobbin, Page Flows, Refero, SaaSUI) to learn how a task is usually st
 ## Color, type, icons, and tools
 
 - Color: Coolors https://coolors.co/ , Adobe Color https://color.adobe.com/ , Realtime Colors https://www.realtimecolors.com/ , Happy Hues https://www.happyhues.co/ . Craft-rules decide; check every pairing against contrast.
-- Type: Google Fonts https://fonts.google.com/ (filter for Vietnamese subset), Fontpair https://www.fontpair.co/ , Typescale https://typescale.com/ . The craft-rules reflex-reject list still applies.
+- Type: Google Fonts https://fonts.google.com/ (filter for Vietnamese subset), Fontpair https://www.fontpair.co/ , Typescale https://typescale.com/ . The craft-rules identity-led display casting rule still applies; compare conventional task/UI fonts on product content and locale rather than imposing novelty.
 - Icons: Lucide https://lucide.dev/ , Iconify https://iconify.design/ , Heroicons https://heroicons.com/ . One family per product, labeled unless universal.
 - Design and prototyping: Figma https://www.figma.com/ , Penpot https://penpot.app/ .
 

@@ -52,9 +52,11 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 
 ## Reference boundary
 
-| Reference URL | Access date | Relevance | Transferable principle | Do not copy |
+| Reference URL | Access date | Relevance | Rendered region/state and concrete transferable mechanism | Why it fits / Do not copy |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
+
+- Inaccessible rendered references / evidence gaps (if any):
 
 ## Direction decision
 
@@ -74,6 +76,16 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 - Interaction/motion system:
 - Project-specific design devices:
 - Static/reduced-motion/failure behavior:
+
+### Visual direction (substantial visual work; affected subset for local change)
+
+- Actor/task or message, domain artifact and expected first three regions:
+- Grid/alignment/spacing, optical grouping and density target tied to the content:
+- Type roles with representative real or fixture text/data and locale fallback:
+- Color roles, shape language and surface/material treatments; what state each communicates:
+- Domain-specific visual or interaction anchor (no mandatory gimmick):
+- Rejected plausible alternative and concrete trade-off:
+- Existing design context preserved / changed:
 
 ## Asset and technology lock
 

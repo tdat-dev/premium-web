@@ -14,6 +14,8 @@ The skill routes each request to the contract that matches the work:
 
 The optional **ENTERPRISE_WORKSPACE** modifier extends product journeys across connected modules, actor handoffs, or tenant boundaries with effective policy verification and persistent project design memory. See [workspace benchmark](skills/build-premium-website/references/workspace-benchmark.md) and run `node skills/build-premium-website/scripts/validate-workspace-fixture.mjs` to check synthetic scenario invariants (not a live application or AI benchmark).
 
+Version 1.12 adds [positive visual direction and craft](skills/build-premium-website/references/visual-direction.md): reference-grounded hierarchy, optical spacing and typography, meaningful data density, surface/shape roles, domain-specific visual anchors, and independent screenshot critique. Product visual craft is evaluated separately from brand ambition and production correctness; Apple HIG/Material remain interaction resources, not aesthetic presets. An optional [visual A/B protocol](skills/build-premium-website/references/visual-benchmark.md) distinguishes controlled tests from paired redesign comparisons.
+
 All three routes retain the same anti-template, accessibility, responsive, browser-evidence, performance, and independent creative-review gates.
 
 Under every route sits a human-factors layer distilled from NN/g, Laws of UX, W3C WCAG 2.2, Baymard, GOV.UK, MeasuringU, and the Google PAIR and Microsoft HAX guidelines: how people perceive, scan, remember, decide, trust, and physically operate an interface; an automated and manual WCAG 2.2 AA check; and evidence levels that keep simulated reviews from being reported as user research.

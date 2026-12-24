@@ -8,7 +8,8 @@ Keep short; fill with actual decisions, not generic aspirations. Link the existi
 - Layout topology, density, hierarchy and navigation:
 - Typography, semantic color/status, spacing and focus conventions:
 - Interaction and motion purpose / reduced-motion behavior:
-- Data and workflow affordances:
+- Domain-specific visual/interaction anchor and data/workflow affordances:
+- Shape/surface roles and example state; matched reference principle:
 - Approved reference principles + boundary (no copying):
 - Accepted exceptions and rationale:
 - Last changed decision / evidence:

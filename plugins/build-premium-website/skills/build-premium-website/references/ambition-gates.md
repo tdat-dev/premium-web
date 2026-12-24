@@ -4,7 +4,7 @@ Copyright (c) 2026 ByteWaker. Part of the `build-premium-website` skill. See LIC
 
 The craft rules and structural bans are floors: they delete the failures. A page that merely passes them converges on *tasteful and forgettable*: symmetric container-locked sections, timid type, flat vector placeholders, zero motion. That is the polished form of AI slop, and award-level references reject it on sight.
 
-This file is the demand side. Load it for every `LANDING_BRAND` or `HYBRID` build/redesign with visual freedom (skip for `DASHBOARD_PRODUCT` and `LOCAL_CHANGE`). Each gate below must be **satisfied or explicitly waived in the decision record with a named reason**. An unsatisfied, unwaived gate caps the creative verdict: the readiness package may not claim more than `CLEAN BASELINE`, never "premium", "award-caliber", or equivalent.
+This file is the brand-specific demand side. The shared [visual direction contract](visual-direction.md) defines positive craft evidence for all routes, including product work; these brand ambition gates must not be imported into repeated-task workspace UI. Load it for every `LANDING_BRAND` or `HYBRID` build/redesign with visual freedom (skip for `DASHBOARD_PRODUCT` and `LOCAL_CHANGE`). Each gate below must be **satisfied or explicitly waived in the decision record with a named reason**. An unsatisfied, unwaived gate caps the creative verdict: the readiness package may not claim more than `CLEAN BASELINE`, never "premium", "award-caliber", or equivalent.
 
 ## Gate A: Media mandate
 

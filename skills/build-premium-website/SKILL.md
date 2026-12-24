@@ -16,7 +16,8 @@ A status report is invalid unless it quotes, from the final build:
 2. the `BLOCKER_CANDIDATE` / `ADVISORY` counts of [scripts/audit-ai-slop.mjs](scripts/audit-ai-slop.mjs) with each blocker candidate dispositioned;
 3. the filled Slop sweep from the critique ledger;
 4. the fresh-eyes reviewer's verdict (or `fresh-eyes: unavailable` and the cap);
-5. the filled Human-factors pass and heuristic evaluation, and the manual accessibility script results, each UX claim carrying its evidence level (`MEASURED`, `OBSERVED`, `SIMULATED`, `USER-TESTED`, `ANALYTICS`, `ASSUMED`).
+5. for visual work, the Visual Direction verdict and applicable VC-axis observations from rendered evidence, separately from production status;
+6. the filled Human-factors pass and heuristic evaluation, and the manual accessibility script results, each UX claim carrying its evidence level (`MEASURED`, `OBSERVED`, `SIMULATED`, `USER-TESTED`, `ANALYTICS`, `ASSUMED`).
 
 Every in-scope interactive control must be exercised in a real browser when authorized. Use isolated seeded fixtures or a sandbox for mutations; production smoke tests are read-only, and never submit destructive, financial, permission, or other live business actions just to satisfy QA. Record skipped unsafe actions and missing evidence; do not mark them tested. For safe controls, `render-check` lists controls with no listener as `dead_controls`, but a listener that does the wrong thing is only caught by using it. Counting by eye does not replace the scripts: builders' manual counts of em-dashes and contrast have been wrong by a factor of three.
 
@@ -37,7 +38,7 @@ For every `DASHBOARD_PRODUCT` task and the product side of every `HYBRID` task, 
 
 For product work with the `ENTERPRISE_WORKSPACE` modifier, load [references/enterprise-workspace.md](references/enterprise-workspace.md) only for the scoped cross-module or tenant journey. Existing archetypes and their in-scope cross files remain the defaults.
 
-Before designing or critiquing any visual surface, also load [references/craft-rules.md](references/craft-rules.md): the measurable floors and structural bans that make critique concrete. Its violations are severity-graded defects under the enforcement contract, not taste notes.
+Before designing or critiquing any visual surface, also load [references/craft-rules.md](references/craft-rules.md): the measurable floors and structural bans that make critique concrete. Its violations are severity-graded defects under the enforcement contract, not taste notes. For substantial visual work, load [references/visual-direction.md](references/visual-direction.md): positive art direction and visual-craft axes for the actual route, rendered same-archetype reference observations, and screenshot critique beyond slop detection. This is a creative verdict layer, not a universal Apple/Material aesthetic or a new production gate. On LOCAL_CHANGE, read only affected axes and preserve established direction.
 
 Before designing or critiquing any surface on any route, also load the human-factors layer (for `LOCAL_CHANGE`, read only applicable sections and affected accessibility checks). It is the authority for whether people can actually use what was built, and its failures are graded defects like any other. Cadence: the Human-factors pass runs on every render pass of the changed surfaces; the heuristic evaluation, cognitive walkthrough, and manual accessibility script run once at final verification (step 6) and again only for surfaces a later fix touches. On the `LOCAL_CHANGE` fast path, apply only the HF rows and accessibility checks that the changed component can affect, plus the automated `a11y:` counts.
 
@@ -53,6 +54,7 @@ For greenfield work, creative art direction, or any task with substantial visual
 
 Read the remaining references only when relevant:
 
+- Use [references/visual-vocabulary.md](references/visual-vocabulary.md) selectively to diagnose a visual symptom; use [references/visual-benchmark.md](references/visual-benchmark.md) only for skill/workflow comparisons.
 - Use [references/source-library.md](references/source-library.md) to verify a rule or number at its source, to pick the design system to study for a component, or to choose reference galleries in step 2.
 - Use [references/awwwards-evidence-rubric.md](references/awwwards-evidence-rubric.md) when researching references or preparing a creative review package.
 - Use [references/media-contract-prompts.md](references/media-contract-prompts.md) before approving a media-led direction or when an asset is missing.
@@ -82,7 +84,7 @@ Use [assets/decision-record.template.md](assets/decision-record.template.md) to 
 
 ### 2. Research without copying
 
-When web access exists, browse 3-5 recent references (choose galleries and design systems with [references/source-library.md](references/source-library.md)) selected for the actual industry, content model, interaction, or technical problem. Prefer direct project pages and rendered evidence. Record the URL, access date, relevance, transferable principle, and originality boundary. Never copy a signature composition, interaction, identity, copy line, or asset bundle.
+When web access exists, browse 3-5 recent references (choose galleries and design systems with [references/source-library.md](references/source-library.md)) selected for the actual industry, content model, interaction, or technical problem. For material visual work prefer actual rendered same-archetype/task surfaces; record concrete region/state and transferable visual mechanisms per [references/visual-direction.md](references/visual-direction.md), alongside URL, access date, relevance and originality boundary. A component system is a behavior reference, not an art-direction preset. Never copy a signature composition, interaction, identity, copy line, or asset bundle.
 
 When browsing is unavailable, request links or screenshots and mark the evidence gap. Never fabricate references, dates, awards, or scores.
 
@@ -114,12 +116,12 @@ For each implementation slice:
 2. Build the smallest complete slice with semantic structure and progressive enhancement.
 3. Run the real experience and capture the states required by the coverage matrix.
 4. Critique observable outcomes in the order defined by the enforcement contract, run [scripts/render-check.mjs](scripts/render-check.mjs) (screenshots at 1440 and 390, overflow, contrast, word stacking, no-JS visibility, broken images, JS errors, target size, accessible names, and a real Tab pass for focus visibility and obscuring) and [scripts/audit-ai-slop.mjs](scripts/audit-ai-slop.mjs) on the build, and fill the **Slop sweep** and the **Human-factors pass** in the critique ledger from the screenshots.
-5. Record defects and before/after evidence in [assets/critique-ledger.template.md](assets/critique-ledger.template.md).
+5. Record defects, applicable positive visual-craft axes (VC-01–07) and matching before/after evidence in [assets/critique-ledger.template.md](assets/critique-ledger.template.md).
 6. Repeat until no unhandled P0 or P1 defect remains.
 
 Do not approve work from source code or a single beauty screenshot.
 
-**Fresh-eyes review before any status above `IMPLEMENTATION INCOMPLETE`.** The builder's own sweep is not enough: builders consistently mark their own tells absent. When the host can start a subagent, give a fresh one only the brief, the screenshots, the audit output, and the Slop sweep table with results blanked, and ask it to fill the sweep and list P0/P1 defects. For small scoped changes reuse one independent reviewer; do not launch redundant reviewers or reload unrelated references. Frame it adversarially: "assume this page was generated by an AI with no designer; name the three most template-like elements with screenshot evidence, then fill the sweep". A reviewer that returns no finding must justify each `ABSENT` row with where it looked. Its `PRESENT` rows become defects even if the builder disagrees; a disagreement is resolved by changing the build or recording an exception, not by overruling the reviewer. When no subagent or second person is available, record `fresh-eyes: unavailable` and cap the status at `NOT PRODUCTION READY`.
+**Fresh-eyes review before any status above `IMPLEMENTATION INCOMPLETE`.** The builder's own sweep is not enough: builders consistently mark their own tells absent. When the host can start a subagent, give a fresh one only the brief, the screenshots, the audit output, and the Slop sweep table with results blanked, and ask it to fill the sweep and list P0/P1 defects. For small scoped changes reuse one independent reviewer; do not launch redundant reviewers or reload unrelated references. Frame it adversarially: "assume this page was generated by an AI with no designer; name the three most template-like elements with screenshot evidence, then fill the sweep". For visual work, also require an independent VC-axis review per [references/visual-direction.md](references/visual-direction.md), with the builder's rationale/self-score withheld. Record a region, observed outcome, effect and proposed revision; recapture corrected areas. A reviewer that returns no finding must justify each `ABSENT` row with where it looked. Its `PRESENT` rows become defects even if the builder disagrees; a disagreement is resolved by changing the build or recording an exception, not by overruling the reviewer. When no subagent or second person is available, record `fresh-eyes: unavailable` and cap the status at `NOT PRODUCTION READY`.
 
 ### 6. Verify production before creative review
 
@@ -151,7 +153,8 @@ Report:
 11. ambition-gate results (A-E: satisfied / waived-with-reason / failed) and the resulting creative cap, when the gates applied;
 12. exact overall status from the enforcement contract;
 13. confirmation that the run-log entry was appended (or why not). An unmentioned run-log is an incomplete package;
-14. the quoted `RENDER-CHECK` and audit summary lines, the Slop sweep, and the fresh-eyes verdict.
+14. the quoted `RENDER-CHECK` and audit summary lines, the Slop sweep, and the fresh-eyes verdict;
+15. for visual work, the separate `VISUAL DIRECTION` verdict, concrete VC evidence, limitations and revisions. A familiar but competent design may still be a CLEAN BASELINE; do not assert aesthetic improvement without a comparable before/after review.
 
 State what was measured, what remains subjective, and what was not verifiable.
 

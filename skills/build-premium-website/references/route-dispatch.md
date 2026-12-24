@@ -69,6 +69,10 @@ Revisit the route when rendered evidence shows any of these:
 
 Record the route change, evidence, affected artifacts, and tests. Do not silently switch contracts after implementation.
 
+## Shared positive visual-craft evidence
+
+For material visual work on any route, read [visual-direction.md](visual-direction.md) and complete its fields in the existing decision record and critique ledger. Product visual quality is a positive task-fit judgment (focal clarity, grid/type, useful density, semantic shapes/surfaces, domain detail, cross-state coherence), not the landing ambition gates. Report its advisory verdict separately; it cannot override a production condition. LOCAL_CHANGE only inspects affected axes.
+
 ## Gate aggregation
 
 Route gates are subordinate to the anti-slop enforcement status system. A met route gate cannot compensate for a P0, P1-N, or unresolved P1-P. Report route gates separately, then calculate the overall status:
@@ -77,5 +81,6 @@ Route gates are subordinate to the anti-slop enforcement status system. A met ro
 LANDING_BRAND GATE: MET | NOT MET | NOT APPLICABLE
 DASHBOARD_PRODUCT GATE: MET | NOT MET | NOT APPLICABLE
 HYBRID CROSS-SURFACE GATE: MET | NOT MET | NOT APPLICABLE
+VISUAL DIRECTION: ACHIEVED | CLEAN BASELINE | REVISE | UNVERIFIED | NOT APPLICABLE (creative advisory)
 OVERALL STATUS: use the exact anti-slop enforcement status
 ```
