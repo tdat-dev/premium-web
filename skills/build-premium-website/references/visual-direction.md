@@ -20,7 +20,7 @@ At the concept and prototype steps, prefer a fresh reviewer if available; review
 
 ## 2. Positive craft axes
 
-Judge the rendered result. For each applicable axis give a screenshot/state/region, the intended outcome, what is visibly achieved, where it misses, and a targeted correction if not achieved. Use ACHIEVED / REVISE / NOT APPLICABLE with evidence; use UNVERIFIED for missing render evidence. These are visual judgments, not automated scores.
+Judge the rendered result. Use [color and finish](color-and-finish.md) for materially revised palettes/themes, aesthetic review or high-risk state/finish. Record effective color role pairings and contextual evidence under VC-04, not a separate scoring system. For each applicable axis give a screenshot/state/region, the intended outcome, what is visibly achieved, where it misses, and a targeted correction if not achieved. Use ACHIEVED / REVISE / NOT APPLICABLE with evidence; use UNVERIFIED for missing render evidence. These are visual judgments, not automated scores.
 
 | Axis | LANDING_BRAND | DASHBOARD_PRODUCT (and product side of HYBRID) | Observable comparison/test |
 | --- | --- | --- | --- |

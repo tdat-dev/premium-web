@@ -1,8 +1,8 @@
 # Reflex registry 2026
 
-Last reviewed: 2026-07-14
+Legacy signal list: 2026-07-14. Reviewed 2026-12-24 for context and current evidence; see [December snapshot](visual-evidence-2026-12.md). The inherited list is retained as historical candidates, not represented as a newly measured generator sample.
 
-Use this dated registry for greenfield work, creative art direction, and high-freedom redesigns. These are saturated 2025-2026 generator fingerprints, not eternal bans and not proof that a design is AI-made. A single signal may be the correct product choice.
+Use this dated registry for greenfield work, creative art direction, and high-freedom redesigns. These are dated review candidates from 2025-2026, not eternal bans or reliable proof of AI authorship. Count only an evidenced contextual defect/unearned combination, not a color, face, container or material alone. A single signal may be the correct product choice.
 
 The question is not "does this pattern exist?" It is "did the project earn this pattern through content, function, brand, or evidence?"
 
@@ -66,6 +66,10 @@ In those cases:
 4. Test whether the design remains recognizable when decorative effects are removed.
 
 The exception applies to the justified register, not to every fashionable pattern associated with it.
+
+## December 2026 watchlist (not promoted to counted signals)
+
+Compare [current evidence](visual-evidence-2026-12.md): state accents used for conflicting meanings, color added equally to every surface, decorative layers and tiny low-priority metadata compressing meaningful content, and repeated neutral-ledger + single-accent direction despite different briefs. These are community/local observations plus plausible hypotheses, not newly established prevalence. Mark a candidate only with screenshot/context and compare counterexamples; do not count it toward the intervention thresholds until a traceable repeated cross-output sample supports promotion. A visibly misleading or inaccessible state remains a defect under existing gates regardless of frequency.
 
 ## Annual refresh
 

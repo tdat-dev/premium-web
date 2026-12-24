@@ -95,6 +95,10 @@ A library speeds up building and often brings accessible behavior; it never deci
 
 Libraries' default looks are exactly the template look the reflex registry flags. Restyle to the decision record's tokens.
 
+## Contemporary product decisions
+
+The optional [December 2026 visual evidence snapshot](visual-evidence-2026-12.md) documents primary release/design cases (Linear, Notion, Shopify, Apple and Google) with evidence limits and current anecdotal hypotheses. Re-check direct visuals and dates when relevant; use them as a starting point, not a preset or a substitute for project-specific task references.
+
 ## Galleries and flow libraries (reference research)
 
 Checked 2026-10-24 and viewed by the owner. Start with the free curated set; the paid flow libraries are better for real product UI, which free sources cover thinly.

@@ -48,6 +48,8 @@ Use [visual-direction.md](../references/visual-direction.md), not a source-only 
 | VC-06 Domain expression & detail | | | | |
 | VC-07 Cross-state coherence & finish | | | | |
 
+VC-04 palette/finish evidence (when relevant): role/section/state/effective foreground-background, measured contrast or unavailable, qualitative role/hierarchy and revision. Include selected/hover/focus/error or nested background where affected; distinguish perception from objective accessibility.
+
 Independent reviewer, inputs withheld, first read/job, top template-like issues, affected regions, trade-offs, and revised matched evidence:
 
 - Compared reference pixels/regions, salient elements, materially unexplained gap or context-specific alternative per applicable axis:
@@ -70,7 +72,7 @@ Fill every row from the rendered screenshots at each tested width, not from inte
 | SW-14 | Parallel-column filler, decorative diagrams, scroll-reveal on most blocks, stub navigation, sparkle AI glyph, zigzag rows + closing CTA band (bans 5, 13, 14, 15) |  |  |
 | SW-07 | Unsourced proof: popularity badge, stat, quote, logo, "trusted by" (ban 10) |  |  |
 | SW-08 | Fixtures (and derived statuses computed from them): read ten records end to end. PRESENT if any field contradicts another (note vs reason, dates out of order, person changes mid-history, totals do not sum) or anything reads as placeholder |  |  |
-| SW-09 | Palette equals category reflex or saturated look (a)-(d); reject-list display casting or unsupported reflex font (conventional product roles may be justified by rendered task fit) |  |  |
+| SW-09 | Contextually unsupported palette/type reflex or repeated saturated combination; hue/font/material alone is not a defect (justify role fit in actual rendering) |  |  |
 | SW-10 | Generated image posing as client work, reused, or uncanny (ban 12) |  |  |
 | SW-11 | Content hidden or covered when JS/animation fails; text under scrims or overlays |  |  |
 | SW-12 | Narrowest width: every primary action reachable, charts/tables legible; `render-check` counts all 0 or dispositioned, including the slop signals (scroll_animated, nested_boxes, emoji_icons, warm_neutral_body) |  |  |

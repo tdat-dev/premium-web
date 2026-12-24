@@ -85,7 +85,7 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 - Structural study A/B and task/placement trade-off, then bounded styled alternatives and reasoned selection (where required; actual render paths):
 - Grid/alignment/spacing, optical grouping and density target tied to the content:
 - Type roles with representative real or fixture text/data and locale fallback:
-- Color roles, shape language and surface/material treatments; what state each communicates:
+- Color roles, shape language and surface/material treatments; actual task/content/brand source, alternative in context, state roles and what each communicates (see color-and-finish when applicable):
 - Domain-specific visual or interaction anchor (no mandatory gimmick):
 - Rejected plausible alternative and concrete trade-off:
 - Existing design context preserved / changed:

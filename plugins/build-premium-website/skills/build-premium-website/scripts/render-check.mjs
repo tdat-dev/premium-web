@@ -17,7 +17,7 @@ import { tmpdir, homedir } from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const VERSION = '1.4.1';
+const VERSION = '1.4.2';
 const args = process.argv.slice(2);
 const asJson = args.includes('--json');
 const positional = args.filter((a) => !a.startsWith('--'));
@@ -499,7 +499,7 @@ const report = {
     'text_collisions lists text drawn over other text or small SVG marks (labels printed through map dots, captions under panels).',
     'hidden_with_js counts text that is still invisible after a full scroll pass (closed menus, tabs, and dialogs are expected there; review each).',
     'Full-page captures draw position:fixed/sticky elements once, over whatever content sits there; judge fixed bars from the -scroll frames, not the full-page image.',
-    'Slop signals (scroll_animated, nested_boxes, emoji_icons, warm_neutral_body) are counts to disposition, not verdicts: scroll_animated >= 5 is the reveal-everywhere tell (craft ban 14), nested_boxes > 0 is box-in-box-in-box (ban 11), emoji_icons > 0 is S-33, warm_neutral_body = 1 is ban 8 unless the brand record justifies it.',
+    'Slop signals (scroll_animated, nested_boxes, emoji_icons, warm_neutral_body) are counts to disposition, not verdicts: scroll_animated >= 5 is the reveal-everywhere tell (craft ban 14), nested_boxes > 0 is box-in-box-in-box (ban 11), emoji_icons > 0 is S-33, warm_neutral_body = 1 is a context-only advisory; record evidence, not an automatic failure.',
     'small_targets lists pointer targets under 24x24 CSS px that also fail the WCAG 2.5.8 spacing exception (inline links in running text are exempt); touch-first surfaces should still aim for 44px (Apple) / 48dp (Material).',
     'unnamed_controls lists links, buttons, and fields with no accessible name (icon-only buttons without aria-label, inputs without a label); placeholder_labels lists fields whose only label is placeholder text, which disappears on input.',
     'focus_* come from pressing Tab up to 60 times on the desktop render: focus_invisible = focus moved but nothing on the element, its pseudo-elements, or its two nearest ancestors changed (2.4.7); focus_obscured = every sampled point of the focused element sits under a fixed/sticky layer (2.4.11); focus_hidden = focus landed on something invisible or off-screen (closed menu links, hidden drawers). keyboard_unreachable = 1 means Tab never reached any of the page controls (2.1.1). details.keyboard.truncated says when the pass stopped early (iframe, trap, or the 60-stop cap); focus inside embeds and after the cap is checked by hand. Shadow DOM focus is followed into open shadow roots; rings drawn further away than the element, its pseudo-elements, next sibling, labels, and two ancestors show as focus_invisible and need a screenshot to disposition.',
@@ -543,5 +543,5 @@ clearInterval(keepAlive); ws.close(); proc.kill();
 // Remove the throwaway Chrome profile (hundreds of runs once filled a drive). Chrome releases files shortly after exit.
 await new Promise((r) => { proc.once("exit", r); setTimeout(r, 3000); });
 for (let i = 0; i < 5; i++) { try { rmSync(profile, { recursive: true, force: true }); break; } catch { await sleep(400); } }
-const fail = s.overflow_desktop || s.overflow_mobile || s.js_errors || s.contrast_failures || s.word_stacking || s.text_collisions || s.clipped_content || s.dead_controls || s.assert_failures || s.nav_hidden_desktop || s.progress_empty || s.blank_page || s.hidden_without_js || s.broken_images || s.scroll_animated >= 5 || s.nested_boxes || s.emoji_icons || s.warm_neutral_body || s.small_targets || s.unnamed_controls || s.placeholder_labels || s.img_missing_alt || s.doc_basics || s.focus_invisible || s.focus_obscured || s.focus_hidden || s.keyboard_unreachable;
+const fail = s.overflow_desktop || s.overflow_mobile || s.js_errors || s.contrast_failures || s.word_stacking || s.text_collisions || s.clipped_content || s.dead_controls || s.assert_failures || s.nav_hidden_desktop || s.progress_empty || s.blank_page || s.hidden_without_js || s.broken_images || s.scroll_animated >= 5 || s.nested_boxes || s.emoji_icons || s.small_targets || s.unnamed_controls || s.placeholder_labels || s.img_missing_alt || s.doc_basics || s.focus_invisible || s.focus_obscured || s.focus_hidden || s.keyboard_unreachable;
 process.exit(fail ? 1 : 0);
