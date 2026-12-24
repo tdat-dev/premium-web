@@ -22,6 +22,7 @@ Edge rules:
 - A product screenshot on a landing page follows `LANDING_BRAND`, but its claims and depicted state must remain truthful.
 - If the requested change touches only one side of a larger hybrid system, route the bounded change to that side and record the other surface as an integration risk.
 - If the primary outcome remains ambiguous, compare the first successful user action under each route. Select the route whose gate can actually prove that success and record the rejected route.
+- A personal itinerary, saved-place organizer, or other consumer-owned plan is `DASHBOARD_PRODUCT` when the task is organizing information for oneself, even without sign-in or business data. The public travel story that inspires a visit is `LANDING_BRAND`. Choose `HYBRID` only when the scoped journey genuinely crosses both; a photo-rich application is not a landing page by appearance alone.
 
 ## Classify the product archetype
 

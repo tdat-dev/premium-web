@@ -33,6 +33,7 @@ Classification rules:
 - **Industry is not an archetype.** A logistics dispatcher panel is admin/back-office (queues + exceptions); it takes scheduling as a secondary only if dispatchers book time slots. A clinic reception tool is scheduling primary. Add a secondary only when a screen in scope performs that archetype's job.
 - **Most real products are one primary plus secondaries.** A helpdesk with an order sidebar is support-inbox primary, commerce secondary. Load the primary file in full. From each secondary, read only `Core screen set`, `Signature patterns`, and `Archetype anti-patterns`, and apply only the rows for screens in scope; do not read further archetype files to be thorough.
 - **No row fits**: pick the nearest archetype by shell and job, record `archetype: CUSTOM (nearest: <name>)`, and state which signature patterns transfer and which are replaced.
+- **Consumer-owned planning**: a personal trip schedule with saved ideas but no appointments, seller marketplace, or provider workflow may be `CUSTOM (nearest: Scheduling / booking)` with Consumer web app collection/save patterns, or the reverse if browsing and saving is the primary job. Adapt day/agenda organization and stable IDs; do not invent provider roles, booking slots, payment, social feeds, or a business sidebar. Keep only applicable cross-patterns and coverage.
 - **Admin is the fallback, not the default.** Choose it because the job is record/queue work, not because the brief says "panel".
 
 ## Step 2: Load the cross-cutting files the scope touches
