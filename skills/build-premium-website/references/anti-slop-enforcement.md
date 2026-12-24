@@ -216,6 +216,12 @@ Every rule below defines a tell, a legitimate exception, a replacement, and a te
 | Interaction without parity | Hover/cursor reveals information or control unavailable to keyboard/touch | The effect is purely decorative and the content is already present | Use explicit controls, focus-visible states, and touch-compatible disclosure | Complete the primary journey with keyboard and touch; verify focus order matches visual order |
 | Automatic theme surprise | OS preference changes the visual system without an approved, tested theme | Product requirements explicitly include both themes | Ship one deliberate theme or fully specify both | Test contrast, media, controls, metadata, and persistence in every supported theme |
 
+### Contextual header and Atlas checks
+
+Use [task-first hierarchy](task-first-hierarchy.md) when the opening composition/header changes substantially or clutter is observed. Do not treat dashboard labels, genuine monitoring KPIs, meaningful context or a deliberate brand hero as defects simply because of a static signal. Measure actual task-specific first useful content/control and verify same-task behavior against the baseline or alternative where applicable. Source silence or a smaller header cannot prove a better experience.
+
+The [Atlas](atlas/index.md) is a conditional reference of review candidates and tests. The existing enforcement and route criteria remain authoritative. One actual failure with multiple Atlas IDs is one defect, not multiple votes. Record scoped applicable findings in the existing ledger with evidence, severity and a regression test. No universal application of every entry, no automatic severity assignment, no extra global gate, and no release exception from Atlas labels alone.
+
 ## 10. Risk-based coverage matrix
 
 Map evidence to risk, not to arbitrary screenshot counts.

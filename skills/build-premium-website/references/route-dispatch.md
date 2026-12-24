@@ -74,6 +74,10 @@ Record the route change, evidence, affected artifacts, and tests. Do not silentl
 
 For material visual work on any route, read [visual-direction.md](visual-direction.md) and complete its fields in the existing decision record and critique ledger. Product visual quality is a positive task-fit judgment (focal clarity, grid/type, useful density, semantic shapes/surfaces, domain detail, cross-state coherence), not the landing ambition gates. Report its advisory verdict separately; it cannot override a production condition. LOCAL_CHANGE only inspects affected axes.
 
+## Scoped Atlas review (optional reference)
+
+After classification, the [Atlas router](atlas/index.md) helps select relevant checks by actual surface, feature, task and risk. For material BUILD/REDESIGN/AUDIT, start with the relevant group(s); existing route criteria remain the requirements. POLISH and LOCAL_CHANGE follow only their affected checks, not a site-wide Atlas scan. For opening-composition/header changes and observed clutter, use [task-first hierarchy](task-first-hierarchy.md) and the applicable evidence row in the critique ledger; a static detector is advisory. This does not establish a new surface route or override severity, accessibility, data or product gates.
+
 ## Gate aggregation
 
 Route gates are subordinate to the anti-slop enforcement status system. A met route gate cannot compensate for a P0, P1-N, or unresolved P1-P. Report route gates separately, then calculate the overall status:

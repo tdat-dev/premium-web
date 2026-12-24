@@ -76,6 +76,10 @@ Do not use a disabled control as the only explanation of unmet requirements. Pre
 
 Settings need explicit save semantics: immediate, per-section, or page-level. Do not mix them without visible state and recovery.
 
+## Task-first opening hierarchy (when header or opening changes)
+
+A product title, date/scope, filters, primary task controls and operational content carry different information roles. Do not stack a decorative landing hero, replicated workspace context, description and metrics above the working surface by default. Keep genuine KPI thresholds/decisions and useful cues. Use [task-first hierarchy](task-first-hierarchy.md) to compare same-role/data/task rendered openings, measure predeclared first useful task content/control positions, verify completion and keyboard path, and record effects in the existing ledger. No fixed pixel threshold and no ban on purposeful monitoring headers. A lexical advisory (including the regional header signal) is not a rendered judgment.
+
 ## Charts, KPIs, and analytics
 
 For each visualization record:

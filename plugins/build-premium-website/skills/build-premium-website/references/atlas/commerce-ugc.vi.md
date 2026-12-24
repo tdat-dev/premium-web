@@ -1,0 +1,20 @@
+## Lượt 4. Shopping, khám phá nội dung và cộng đồng
+
+Baymard là nghiên cứu usability theo commerce, không áp tất cả cho DTC nhỏ; ví dụ [DTC user reviews](https://baymard.com/research-articles/user-reviews-dtc). Đối chiếu S13–S23, T01–T14, Q, I, E; không lặp OR/AND facets (S14), no-results (68/I16/I19), so sánh thông số (I10/S18/E14), pending refund (E24/Q12), guest checkout (S21), quản lý history/recommendation (T13/T21/T22).
+
+- **M01. Review Distribution Concealment**: 100 lượt 4 sao và 25×1 + 75×5 đều trung bình 4 nhưng ý nghĩa khác. Khi đủ dữ liệu, hiện count/phân bố, lọc điểm phù hợp và không thổi phồng mẫu nhỏ. [Baymard](https://baymard.com/research-articles/user-ratings-distribution-summary).
+- **M02. Sample-blind Rating Sort**: 5,0/1 review vượt 4,9/1200 không rationale. Test ranking có mẫu chênh lệch, giữ count, giải thích nếu dùng trọng số; không ép thuật toán xếp hạng chung. [Baymard](https://baymard.com/research-articles/sort-by-customer-ratings).
+- **M03. Review-image Traversal Break**: ảnh review phải đóng/mở từng cái, mất người đánh giá gốc. Test next/previous, nguồn mỗi ảnh và return context. [Baymard](https://baymard.com/research-articles/allow-navigation-across-reviews-from-reviewer-images).
+- **M04. Compatibility Assertion Gap**: phụ kiện gắn nhãn tương thích chỉ dựa thương hiệu, chưa có model/đầu cắm/công suất. Test supported, unsupported, unknown dựa dữ liệu, cả cross-sell. [Baymard](https://baymard.com/research-articles/ecommerce-compatibility-databases).
+- **M05. Generic Fit Guide**: dùng bảng size chung dù số đo từng sản phẩm khác nhau. Test size/measurement/units theo item, đường xem gần lựa chọn. [Baymard](https://baymard.com/research-articles/apparel-size-information).
+- **M06. Out-of-stock Dead End**: hết tạm thời trông như ngừng bán. Test các trạng thái, ETA/backorder khi hỗ trợ thật, alternative khi không. [Baymard](https://baymard.com/research-articles/handling-out-of-stock-products).
+- **M07. Unlinked Shoppable Imagery**: ảnh phối đồ/căn phòng dùng bán sản phẩm nhưng không tới SKU tương ứng. Thử mỗi item được quảng bá và trạng thái không bán nữa. [Baymard](https://baymard.com/research-articles/inspirational-product-images-links).
+- **M08. Cart Quantity Commit Race**: số lượng vừa sửa nhưng bấm Checkout trước blur/Update lại gửi giá trị cũ. Test 1→3 ngay Next, tổng tiền và server đúng hoặc đợi commit rõ ràng. [Baymard](https://baymard.com/research-articles/auto-update-users-quantity-changes).
+- **M09. Return-policy Discovery Failure**: không biết điều kiện, thời hạn, phí trả hàng trước mua. Thử PDP/footer cùng các ngoại lệ theo item; không bịa hoặc ẩn policy. [Baymard](https://baymard.com/research-articles/footer-needs-return-shipping-links).
+- **M10. Split-shipment Identity Loss**: cả đơn báo delivered khi kiện thứ hai chưa giao; fixture hai mặt hàng/hai carrier, trạng thái từng kiện, item và ETA. [Baymard](https://baymard.com/research-articles/integrate-tracking-info).
+- **M11. Substitution Scope Surprise**: grocery thay mặt hàng dù người dùng chọn không thay. Test per-item preference, ngân sách, điều kiện và summary; không áp khi sản phẩm không có substitution. [Baymard](https://baymard.com/research-articles/grocery-substitutions).
+- **M12. UGC Moderation Scope Ambiguity**: report, hide và hold-for-review trông như cùng việc; thử sandbox ba tài khoản, report một comment, duyệt/từ chối, quyền, audience; phân biệt report nhận được vs nội dung bị gỡ, bảo vệ reporter. [YouTube reporting](https://support.google.com/youtube/answer/2802027), [comment moderation](https://support.google.com/youtube/answer/15535966).
+
+
+
+Gộp các phép thử không đếm riêng: Figma branch changes vào E08/E09/K04 ([Figma review](https://help.figma.com/hc/en-us/articles/5693123873687-Review-branch-changes)); precise seek cancel media vào I25 ([YouTube precise seeking](https://support.google.com/youtube/answer/12825599)); critical-path dependency vào Q07 ([Microsoft Project](https://support.microsoft.com/en-us/project/show-the-critical-path-of-your-project-in-project)).

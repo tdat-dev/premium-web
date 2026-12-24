@@ -7,7 +7,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
-const VERSION = '1.1.0';
+const VERSION = '1.2.0';
 const SUPPORTED = new Set([
   '.html', '.htm', '.css', '.scss', '.sass', '.less',
   '.js', '.jsx', '.mjs', '.cjs', '.ts', '.tsx', '.vue', '.svelte', '.astro',
@@ -80,6 +80,75 @@ function addRegexFindings(findings, { source, file, root, level, id, pattern, me
       manual_review_required: true,
     });
   }
+}
+
+// Approximate *local* header regions, not an HTML/JSX parser or visual assessment.
+// Mask comments/raw text without shifting line numbers. Dynamic classes and composed
+// framework components need browser review even when the lexical detector is quiet.
+const literalClasses = (tag) => {
+  const value = tag.match(/\bclass(?:Name)?\s*=\s*["']([^"']*)["']/i)?.[1] ?? '';
+  return value.trim().split(/\s+/);
+};
+const headerRegionClass = /^(?:page[-_]?(?:header|head|intro|hero)|overview[-_]?header|dashboard[-_]?header|content[-_]?header|hero|hero[-_]section)$/i;
+const statisticClass = /^(?:stat(?:s|[-_](?:card|tile|value|item))?|metric(?:[-_](?:card|tile|value|item))?|counter|figure[-_]num|big[-_]number|fact[-_]num|number[-_]row|kpi(?:[-_](?:card|tile|value|item))?)$/i;
+const eyebrowClass = /^(?:eyebrow|kicker|overline|section[-_]label|pretitle|subheading[-_]caps)$/i;
+const voidTags = new Set(['area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr']);
+
+function headerClusterFindings(source, rel, findings) {
+  const markup = source.replace(/<!--[\s\S]*?-->|<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, (match) => match.replace(/[^\r\n]/g, ' '));
+  const tags = [...markup.matchAll(/<(\/?)([A-Za-z][\w:.-]*)(?=\s|\/?>)(?:"[^"]*"|'[^']*'|[^'"<>])*>/g)];
+  const byName = new Map();
+  const regions = [];
+  for (let i = 0; i < tags.length; i++) {
+    const token = tags[i];
+    const name = token[2].toLowerCase();
+    if (voidTags.has(name) || /\/\s*>$/.test(token[0])) continue;
+    const list = byName.get(name) ?? [];
+    if (!token[1]) {
+      list.push({ i, candidate: name === 'header' || literalClasses(token[0]).some(c => headerRegionClass.test(c)) });
+      byName.set(name, list);
+    } else {
+      const open = list.pop();
+      if (open?.candidate && token.index - tags[open.i].index <= 40000) {
+        regions.push({ from: open.i, to: i });
+      }
+    }
+  }
+  const clusters = [];
+  for (const { from, to } of regions) {
+    const opening = tags[from];
+    const enclosed = tags.slice(from + 1, to).filter(t => !t[1]);
+    if (!enclosed.some(t => /^h[1-3]$/i.test(t[2]) || literalClasses(t[0]).some(c => /^(?:page[-_]title|header[-_]title|hero[-_]title)$/i.test(c)))) continue;
+    const stats = enclosed.filter(t => literalClasses(t[0]).some(c => statisticClass.test(c))).length;
+    if (stats < 3) continue;
+    const cues = [];
+    if (enclosed.some(t => literalClasses(t[0]).some(c => eyebrowClass.test(c)))) cues.push('eyebrow/kicker');
+    if (enclosed.some(t => t[2].toLowerCase() === 'nav' || literalClasses(t[0]).some(c => /^(?:breadcrumb|breadcrumbs|crumbs)$/i.test(c)))) cues.push('navigation/breadcrumb');
+    if (enclosed.some(t => literalClasses(t[0]).some(c => /^(?:badge|pill|tag|header[-_]badge)$/i.test(c)))) cues.push('badge/pill');
+    if (enclosed.some(t => (t[2].toLowerCase() === 'p' && !literalClasses(t[0]).some(c => eyebrowClass.test(c) || statisticClass.test(c))) || literalClasses(t[0]).some(c => /^(?:subtitle|description|intro[-_]copy|header[-_]description)$/i.test(c)))) cues.push('supporting copy');
+    if (enclosed.some(t => t[2].toLowerCase() === 'button' || /\brole\s*=\s*["']button["']/i.test(t[0]) || literalClasses(t[0]).some(c => /^(?:cta|primary[-_]cta|secondary[-_]cta|cta[-_]group)$/i.test(c)))) cues.push('action');
+    // A compact task title with an actual action and a separate KPI area is not
+    // this signal. Require several co-located competing cues in the header itself.
+    if (cues.length >= 3 && cues.some(c => c === 'eyebrow/kicker' || c === 'supporting copy' || c === 'badge/pill')) {
+      clusters.push({ from, to, stats, cues, line: lineAt(source, opening.index) });
+    }
+  }
+  clusters.sort((a,b) => a.from - b.from || b.to - a.to);
+  const reported = [];
+  for (const cluster of clusters) {
+    if (reported.some(r => r.from <= cluster.from && r.to >= cluster.to)) continue;
+    reported.push(cluster);
+    findings.push({
+      level: 'ADVISORY',
+      id: 'HEADER_CLUSTER_CANDIDATE',
+      file: rel,
+      line: cluster.line,
+      evidence: `Header-local lexical cues: ${cluster.stats} statistic markers; ${cluster.cues.join(', ')}`,
+      message: 'A concentrated header scaffold merits the task-first rendered review (Atlas BASE-01/05/08/14). Identify the first useful content or control for the actual task, measure its location, and justify KPI/metadata roles against a compact alternative. Real monitoring KPIs and informative brand heroes may be essential; do not remove them from a source-only advisory. Tables elsewhere do not dismiss this header.',
+      manual_review_required: true,
+    });
+  }
+  return reported.length;
 }
 
 function auditFile(source, file, root, findings) {
@@ -197,8 +266,9 @@ function auditFile(source, file, root, findings) {
     });
   }
 
+  const localHeaderClusters = isMarkup ? headerClusterFindings(source, rel, findings) : 0;
   const statClasses = (source.match(/class(?:Name)?\s*=\s*["'][^"']*\b(?:stats?|metric|counter|figure-num|big-number|fact-num|number-row|kpi-value)\b/gi) ?? []).length;
-  if (statClasses >= 3 && !/role\s*=\s*["']application["']|\bdashboard\b|<table\b/i.test(source)) {
+  if (!localHeaderClusters && statClasses >= 3 && !/role\s*=\s*["']application["']|\bdashboard\b|<table\b/i.test(source)) {
     findings.push({
       level: 'ADVISORY',
       id: 'NUMBER_ROW_TEMPLATE',

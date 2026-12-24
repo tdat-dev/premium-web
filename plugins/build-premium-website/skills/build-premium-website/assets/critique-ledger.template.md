@@ -34,6 +34,27 @@
 | Performance and runtime failure |  |  |  |
 | Reflex-registry signals |  |  |  |
 
+## Task-first opening review (only when header/opening changes materially or clutter observed)
+
+See [task-first hierarchy](../references/task-first-hierarchy.md). Declare the target(s) before comparing, same task/role/fixture/content/appearance/viewport across A/B. No fixed height target. For no baseline/audit/local limitation record scope and evidence gap.
+
+- Real task, role and fixture:
+- Predeclared useful content/control and why:
+- Opening components (keep/move/remove, decision/control role, duplication; each KPI rationale and data source):
+- Comparison context and reviewer (actual or simulated):
+
+| Viewport CSS px / state | Baseline/alternative capture | Header bottom px / target top px | Actually visible/occluded/scrolled? | Same task result + keyboard/focus | Evidence/result after |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
+## Selected Atlas findings (optional supplement, not a site-wide checklist)
+
+Choose relevant IDs using [Atlas index](../references/atlas/index.md); one actual failure with related IDs belongs in one row. Existing enforcement severity/status and evidence apply. Local changes may use an existing critique/defect row instead. Record a concrete N/A reason only for an examined feature that does not apply; untested risks remain unverified.
+
+| Surface / role / state and primary Atlas ID (+ related IDs) | Observable symptom or scoped risk | Evidence level + location | Severity or contextual disposition | Revision and same-task regression | Result / remaining limitation |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+
 ## Positive visual-craft review (substantial visual work; applicable subset for LOCAL_CHANGE)
 
 Use [visual-direction.md](../references/visual-direction.md), not a source-only or stylistic checklist. Record actual screenshots/state/region and outcomes; missing render evidence is UNVERIFIED. Keep this judgment distinct from the production gate and Slop sweep.

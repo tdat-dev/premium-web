@@ -1,0 +1,34 @@
+# Task-first hierarchy: header, useful content and clutter
+
+Apply to substantial opening-composition or application-shell/header work, or an observed clutter concern or `HEADER_CLUSTER_CANDIDATE`. For a local fix, test only the affected task/viewport. This is an evidence-backed review under the existing route/VC/HF/production criteria, **not a new universal fixed-height gate**. It operationalizes the Atlas BASE-01, BASE-05, BASE-08 and BASE-14 checks (see [Atlas index](atlas/index.md)).
+
+## Distinguish the two problems
+
+- **Content clutter:** metadata, breadcrumbs, repeated labels/description, ornamental badges, KPI/CTA duplicates may add no task meaning. Remove, merge or relocate only after checking what information or action would be lost.
+- **Design clutter:** valuable information is organized poorly, fights with the title/action, or delays access to the working surface. Preserve useful content while improving grouping, hierarchy, density and navigation.
+
+An invoice queue user finds an invoice, filters the queue, verifies its status and acts within their role; a calendar user navigates the date and reads/edits events; a monitoring user must see a threshold, comparison, timing/freshness or anomaly before acting. A landing hero can be the necessary explanation/proof for a decision. Density is not itself clutter. Do not amputate useful content or identity to make a screenshot look clean.
+
+For each opening component (title, route context, date/scope, description, badge, CTA, KPI), state the decision/control it serves and whether the same information exists nearer the working surface. A monitoring KPI needs its actual units, data source/definition, freshness, legitimate role, and decision or threshold; the [data contract](../assets/dashboard-data-contract.template.md) applies regardless of placement. Allow purposeful titles/actions/breadcrumbs, helpful onboarding context, content-rich brand heroes, and meaningful metrics. No unconditional number of cards, KPIs, pixels, spacing, or color choice.
+
+## Rendered paired test
+
+1. Identify a **real primary task and role** with a representative fixture. Name the first useful element/content for that task before comparing (e.g., invoice search/filter plus the first readable matching row; calendar current week control and event grid; price/capability explanation then relevant CTA). A generic button, skeleton, hidden focusable, duplicate label, or heading does not qualify simply because it is early. For passive monitoring or narrative, first decision-relevant content counts; a CTA need not exist.
+2. Compare the actual baseline and compact/task-oriented alternative when there is a header-clutter/design choice. If no baseline (new build), compare credible layout prototypes; if audit-only without authorized changes or scope too local, observe the actual layout and document why comparison is unavailable/not applicable. Do not manufacture an improvement claim.
+3. Hold data, content/offer, role, task, device/browser, theme, font/loading/state, initial scroll (top), and viewport constant across the two designs. Include desktop 1440×900 and mobile 390×844 CSS px for general cross-device openings, plus actual risky widths/states as meaningful. Where device dimensions are different, report actual CSS viewport. Take rendered captures, not wireframe or source estimates. Label synthetic data and simulated reviewer.
+4. Record header bottom (CSS viewport px) and each predeclared target's top offset `element.getBoundingClientRect().top` relative to viewport at rest. Check whether its decision-relevant content is visible and accessible without overlap or clipping (including sticky chrome) using the rendered screenshot and interaction. Record initial scroll, actual viewport and any scroll needed to reach the target. **Location is a diagnostic, not a universal limit or quality score.** Earlier is only better if comprehension and completion are preserved. A purposeful hero may put the CTA later.
+5. Complete the same task in the browser, including keyboard activation/focus and relevant touch/resize or failure states. Check data/scope/result, not just apparent clicks. Log any real harm, actual evidence and limitations. Avoid changing role, data or task to improve the metric.
+6. Have an independent reviewer compare captures and task outcome with order/identity hidden where practical; ask which component helps the stated task and why, not which screenshot looks fancier. A simulated agent review is not human preference. Revise and rerun the affected comparison/task. If browser or reviewer unavailable, mark unverified and apply existing readiness caps.
+
+Use the optional task-first block of the [critique ledger](../assets/critique-ledger.template.md) per applicable surface. Report CSS-pixel offsets and actual visibility separately from qualitative verdict. For failed usability, correctness or accessibility use the existing severity and status; aesthetic/layout signal without measured harm remains P2/advisory. No self-issued production exception based on a favorable visual score.
+
+## Static detector boundary
+
+`HEADER_CLUSTER_CANDIDATE` identifies a nearby literal heading, multiple statistic-class markers, and several other opening-scaffold cues in the same header-like region. It is lexical and advisory, not a metric of sections or actual density. A table later in the same file no longer suppresses this regional candidate. The old non-application numeric-row fallback remains a separate broad signal. A real KPI-first monitoring page or informative brand hero may trigger lexical cues legitimately; dynamic class names, component composition, CSS visibility, DOM layout and task intent may evade the detector. Always check scoped render when applicable, even without a finding. Run `node scripts/test-header-audit.mjs` from the skill directory for synthetic positive/negative controls.
+
+## Sources and limits
+
+- [Lewis & Sauro, Perceived Clutter of Websites (2024)](https://measuringu.com/wp-content/uploads/2024/06/2024_MeasuringThePerceivedClutterOfWebsites.pdf) distinguishes content/design clutter in consumer sites; transfer to ERP is a design hypothesis, not measured ERP effect.
+- [Carbon data-table guidelines](https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines) gives context for meaningful table controls.
+- [Apple design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles/) and [Google design review](https://design.google/library/reviewing-the-design-review) are domain examples, not universal web aesthetic prescriptions.
+- [Visual search in GUI, Putkonen et al. (2025)](https://www.sciencedirect.com/science/article/pii/S1071581925000400) motivates task-relevant targets and actual search/testing, not a fixed location or universal style rule.

@@ -1,0 +1,9 @@
+## Lượt 1. Micro-craft, font và tính đọc được
+
+Đối chiếu 43–52, V01–V25, B01–B12, A20–A25. Các đề xuất optical size, icon weight, gradient và token trùng được bỏ. Giữ các phép thử có riêng failure fixture:
+
+- **C01. Synthetic Font-face Failure**: browser tự giả đậm/nghiêng từ font regular vì tải hoặc khai báo sai mặt chữ, dù glyph coverage đã đạt. Kiểm face thực của weight/style, chữ nhỏ và script hỗ trợ; chọn face thật hoặc fallback hợp lý, không áp font-synthesis none bừa bãi. [CSS Fonts 4](https://www.w3.org/TR/css-fonts-4/).
+- **C02. Confusable Glyphs in Critical Identifiers**: 0/O, 1/I/l hoặc ký tự toán có hình quá giống nhau ở OTP, mã đơn và code. Test fixture đọc/copy chính xác mã; chọn font phân biệt glyph cho trường cần thiết, không bắt toàn site monospace. [Google Sans Flex: quá trình thiết kế](https://design.google/library/google-sans-flex-font).
+- **C03. Destructive Case Styling**: CSS uppercase/lowercase làm mã phân biệt hoa thường, acronym, tên riêng hoặc titlecase ngoại ngữ mất nghĩa. Test mã abcD12/ABCD12, locale có case mapping khác; giữ source text chính xác. [CSS Text 4](https://www.w3.org/TR/css-text-4/).
+- **C04. Disambiguation-erasing Truncation**: hai bản ghi chỉ khác hậu tố bị ellipsis thành chuỗi y hệt, dễ chọn nhầm. Thử INV-…-2026-A/B, tên file khác extension, cắt ở vị trí còn phân biệt hoặc wrap, cho xem đầy đủ qua touch/keyboard. [Carbon overflow content, cập nhật 12/08/2026](https://www.carbondesignsystem.com/building-blocks/core/patterns/overflow-content).
+- **C05. Copy-hostile Value Rendering**: mã lỗi, số serial, địa chỉ cần trao đổi nhưng không chọn/copy được phải chép tay. Test copy đúng raw value qua keyboard/touch và cơ chế có chủ đích; bảo vệ dữ liệu nhạy cảm theo nghiệp vụ. [Apple labels](https://developer.apple.com/design/human-interface-guidelines/labels).

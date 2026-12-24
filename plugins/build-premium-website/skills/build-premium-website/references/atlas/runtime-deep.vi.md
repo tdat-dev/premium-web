@@ -1,0 +1,13 @@
+## Lượt 7. Frontend vận hành, nhập liệu và độ bền dữ liệu
+
+Đối chiếu 315 mục, W01–W10, F01–F25, A, D, E. Các vấn đề dưới đây là correctness/runtime, không phải dấu hiệu ảnh do AI tạo.
+
+- **J01. Render-error Blast Radius**: một card bị exception làm cả app trắng. Inject payload malformed ở widget không critical; fallback/retry tại vùng có lỗi, giữ điều hướng và vùng độc lập. Khác W03 (pending). [React error boundary](https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary).
+- **J02. IME Premature Commit**: nhấn Enter đang chọn chữ Nhật/Trung lại gửi chat/submit ngay. Thử IME thật với compositionstart/end/keydown, chỉ gửi sau ý định commit. [W3C UI Events](https://www.w3.org/TR/uievents/).
+- **J03. Grapheme-splitting Edits/Counters**: ký tự tiếng Việt tổ hợp hoặc emoji gia đình bị cắt giữa dấu, tính sai số ký tự, xóa/caret sai. Thử NFC/NFD, emoji, grapheme cluster khi giới hạn là ký tự người dùng; khác giới hạn bytes kỹ thuật. [Unicode Text Segmentation](https://www.unicode.org/reports/tr29/tr29-44.html).
+- **J04. Locale Ordering Mismatch**: danh sách tên quốc tế hoặc tiếng Việt được sort codepoint sai kỳ vọng; đối chiếu collation theo locale/nghiệp vụ toàn dataset thay vì sort từng page; natural/numeric sorting chỉ khi cần. [Unicode CLDR collation](https://unicode.org/reports/tr35/tr35-collation.html).
+- **J05. Locale Numeric Parse Corruption**: format hiện đúng nhưng nhập 1.234,56 thành 1.234; test group/decimal/numerals của locale và echo giá trị chuẩn trước commit. [Unicode CLDR numbers](https://unicode.org/reports/tr35/tr35-numbers.html).
+- **J06. Civil-date/DST Round-trip Corruption**: ngày sinh/date-only đổi một ngày khi chuyển timezone; giờ DST không tồn tại hoặc lặp. Test save/read qua zone, mốc offset và recurrence. [Temporal timezone](https://tc39.es/proposal-temporal/docs/timezone.html), [PlainDate](https://tc39.es/proposal-temporal/docs/plaindate.html) (khái niệm, chọn triển khai phù hợp browser).
+- **J07. Storage Durability Illusion**: báo Đã lưu khi local storage quota/write fail hoặc bị eviction. Test storage reject/reload, nêu local vs synced và cơ chế recovery/backup theo use case. [WHATWG Storage](https://storage.spec.whatwg.org/).
+
+Bổ sung ca hồi quy F25 (không thêm ID): mất response sau khi server commit, kết quả chưa biết; reconcile trạng thái trước retry có hậu quả. [RFC 9110 idempotency](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2). Backend xác thực quyền và dữ liệu thực; frontend render nội dung không tin cậy đúng encoding/allowlist. [OWASP Web Frontend Security](https://cheatsheetseries.owasp.org/cheatsheets/Web_Frontend_Security_Cheat_Sheet.html). Không thay security review bằng UX checklist.

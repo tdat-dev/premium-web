@@ -18,7 +18,8 @@ A status report is invalid unless it quotes, from the final build:
 4. the fresh-eyes reviewer's verdict (or `fresh-eyes: unavailable` and the cap);
 5. for visual work, the Visual Direction verdict and applicable VC-axis observations from rendered evidence, separately from production status;
 6. the filled Human-factors pass and heuristic evaluation, and the manual accessibility script results, each UX claim carrying its evidence level (`MEASURED`, `OBSERVED`, `SIMULATED`, `USER-TESTED`, `ANALYTICS`, `ASSUMED`);
-7. the scoped `FONT LANGUAGE GATE` verdict for target-language content and actual loaded fonts/fallback at representative states and widths, per [references/font-language-coverage.md](references/font-language-coverage.md).
+7. the scoped `FONT LANGUAGE GATE` verdict for target-language content and actual loaded fonts/fallback at representative states and widths, per [references/font-language-coverage.md](references/font-language-coverage.md);
+8. where opening composition/header changed or clutter is observed, the task-first rendered outcome, selected target/control/content visibility and location, applicable paired comparison and justified KPI roles per [references/task-first-hierarchy.md](references/task-first-hierarchy.md); declare unavailable evidence rather than inferring a pass.
 
 Every in-scope interactive control must be exercised in a real browser when authorized. Use isolated seeded fixtures or a sandbox for mutations; production smoke tests are read-only, and never submit destructive, financial, permission, or other live business actions just to satisfy QA. Record skipped unsafe actions and missing evidence; do not mark them tested. For safe controls, `render-check` lists controls with no listener as `dead_controls`, but a listener that does the wrong thing is only caught by using it. Counting by eye does not replace the scripts: builders' manual counts of em-dashes and contrast have been wrong by a factor of three.
 
@@ -52,6 +53,8 @@ Before writing or reviewing any copy (headlines, body, CTAs, labels, empty/error
 For every `LANDING_BRAND` or `HYBRID` build/redesign with visual freedom, also load [references/ambition-gates.md](references/ambition-gates.md): the demand side. Floors delete failures; the five gates (media, composition risk, type bravery, motion, signature interaction) demand the excellence that floors alone never produce. A page that passes every floor but fails an unwaived gate is capped at `CLEAN BASELINE` and must be reported as such.
 
 For greenfield work, creative art direction, or any task with substantial visual freedom, also read [references/reflex-registry-2026.md](references/reflex-registry-2026.md), [references/structure-catalog.md](references/structure-catalog.md), and [references/run-log.md](references/run-log.md). Treat the registry's dated patterns as review signals, never eternal bans; treat the catalog's macrostructure pick and the run-log diversification protocol as required steps.
+
+For material build/redesign/audit, consult the lightweight [Atlas router](references/atlas/index.md) after applicable route contracts; select only relevant groups and conditional IDs. The optional 389-record Vietnamese research reference includes 377 source URLs and separate evaluation methods. It adds no blanket bans and does not supersede existing criteria. A polish/local change reads only affected checks when they help diagnose its actual risk; never load the full atlas as instructions. Record selected issues once in the existing critique ledger, with evidence, severity, reason for exceptions, and same-task regression. If the opening composition or header is materially changed, or a clutter candidate is observed, apply [task-first hierarchy](references/task-first-hierarchy.md): compare useful content/control positions and task completion in matched rendered states, and justify necessary header metadata/KPIs. No universal header height or KPI count; keep purposeful monitoring and brand content. Static audit silence cannot dismiss this review.
 
 Read the remaining references only when relevant:
 
@@ -156,6 +159,8 @@ Report:
 13. confirmation that the run-log entry was appended (or why not). An unmentioned run-log is an incomplete package;
 14. the quoted `RENDER-CHECK` and audit summary lines, the Slop sweep, and the fresh-eyes verdict;
 15. for visual work, the separate `VISUAL DIRECTION` and `REFERENCE BAR` verdicts, concrete VC evidence, required prototype studies, limitations and revisions. A familiar but competent design may still be a CLEAN BASELINE; do not assert aesthetic improvement without a comparable before/after review.
+
+Include selected Atlas findings in the same rendered critique ledger (no separate 389-row checklist), and the task-first opening-composition comparison/evidence when applicable.
 
 State what was measured, what remains subjective, and what was not verifiable.
 
