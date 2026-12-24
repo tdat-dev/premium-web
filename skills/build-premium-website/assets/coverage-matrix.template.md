@@ -31,7 +31,7 @@ Mark applicable items with a coverage row or an explicit reason for `N/A`.
 | --- | --- |
 | Primary message and action |  |
 | Breakpoint topology changes |  |
-| Long/short/localized content |  |
+| Long/short/localized content; target-script glyphs/marks, loaded variants/subsets and actual fallback at relevant widths and states |  |
 | Keyboard and visible focus |  |
 | Touch and hover parity |  |
 | Zoom/reflow and text scaling |  |

@@ -165,10 +165,12 @@ Situational checks that WCAG does not phrase directly:
 
 **Cognitive accessibility.** The W3C COGA guidance ("Making Content Usable for People with Cognitive and Learning Disabilities") sets eight objectives; treat each as a review question on the primary journey: help users understand what things are and how to use them; help users find what they need; use clear and understandable content; help users avoid mistakes and know how to correct them; help users focus; ensure processes do not rely on memory; provide help and support; support adaptation and personalization.
 
-## 6. Vietnamese-language specifics
+## 6. Target-language integrity and Vietnamese-language specifics
+
+Apply [font and target-language coverage](font-language-coverage.md) on all routes. Locale-specific typography, script behavior and readable fallback need actual render evidence in the existing accessibility/coverage review; a known supported-language defect blocks production. The following points are additional when Vietnamese is present:
 
 - `<html lang="vi">` so screen readers choose a Vietnamese voice and the browser hyphenates and spell-checks correctly. Mixed English passages take `lang="en"`.
-- **Diacritic coverage.** The chosen font must render every Vietnamese glyph, including stacked tone marks (ặ, ẫ, ỡ, ự). A font missing glyphs falls back mid-word and looks broken. Check a sample string such as "Trường Sơn, Đắk Lắk, Quảng Ngãi, tiếng Việt, những ước mơ" at every weight used.
+- **Diacritic coverage.** Check a sample string such as "Trường Sơn, Đắk Lắk, Quảng Ngãi, tiếng Việt, những ước mơ, Ơ, đ, ặ, ẫ, ỡ, ự" plus actual copy in each affected weight/style, including original and relevant NFC/NFD forms. Deliberate locale fallback is acceptable only with coherent rendered evidence.
 - **Line height and caps.** Stacked diacritics need room: keep body line-height at 1.5 or more and check that tight display headings do not clip marks. Avoid all-caps for long Vietnamese headings; tone marks on capitals collide with the line above and slow reading.
 - **Typing.** Vietnamese is typed through Telex or VNI input methods that rewrite characters as the user types. Input masks or handlers that reformat the value on every keystroke, or search that fires on each `keydown`, break this typing. Format on blur, respect `event.isComposing`, and test by typing "Nguyễn Thị Hương" into every text field.
 - **Formats.** Dates `dd/mm/yyyy`, money `1.250.000 ₫` (dot grouping, no decimals), phone numbers accepted as `09xx xxx xxx` or `+84 9xx xxx xxx`.

@@ -17,7 +17,8 @@ A status report is invalid unless it quotes, from the final build:
 3. the filled Slop sweep from the critique ledger;
 4. the fresh-eyes reviewer's verdict (or `fresh-eyes: unavailable` and the cap);
 5. for visual work, the Visual Direction verdict and applicable VC-axis observations from rendered evidence, separately from production status;
-6. the filled Human-factors pass and heuristic evaluation, and the manual accessibility script results, each UX claim carrying its evidence level (`MEASURED`, `OBSERVED`, `SIMULATED`, `USER-TESTED`, `ANALYTICS`, `ASSUMED`).
+6. the filled Human-factors pass and heuristic evaluation, and the manual accessibility script results, each UX claim carrying its evidence level (`MEASURED`, `OBSERVED`, `SIMULATED`, `USER-TESTED`, `ANALYTICS`, `ASSUMED`);
+7. the scoped `FONT LANGUAGE GATE` verdict for target-language content and actual loaded fonts/fallback at representative states and widths, per [references/font-language-coverage.md](references/font-language-coverage.md).
 
 Every in-scope interactive control must be exercised in a real browser when authorized. Use isolated seeded fixtures or a sandbox for mutations; production smoke tests are read-only, and never submit destructive, financial, permission, or other live business actions just to satisfy QA. Record skipped unsafe actions and missing evidence; do not mark them tested. For safe controls, `render-check` lists controls with no listener as `dead_controls`, but a listener that does the wrong thing is only caught by using it. Counting by eye does not replace the scripts: builders' manual counts of em-dashes and contrast have been wrong by a factor of three.
 

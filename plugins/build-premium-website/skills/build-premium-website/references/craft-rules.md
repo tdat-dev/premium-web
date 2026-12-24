@@ -29,7 +29,7 @@ Unexamined font casting is a common visual-template signal. The model's "tastefu
 2. Name the fonts you'd reach for by reflex. For identity-led type and material product typography compare the reflex candidate with another practical face in a representative rendered composition. Keep the stronger fit with evidence; do not discard a font merely for familiarity.
 3. Cast for identity as a *physical object* (a tea-wrapper label, a 1970s manual, a shop receipt), browsing a real catalog when web access exists; cast for product roles using representative data and long/localized content.
 4. Cross-check: if casting simply returns the initial reflex without a role-specific comparison and contextual reason, revisit it. Record the result. "Elegant" is not automatically serif; "technical" is not automatically mono.
-5. **Language coverage is a casting gate**: verify the chosen faces actually cover the content language (e.g. full Vietnamese diacritics at display weights, rendered, not assumed) before locking.
+5. **Language coverage is a casting and production gate**: apply [target-language font coverage](font-language-coverage.md) before locking; test actual loaded resources, role/weight/style/subset, script combinations, intended fallback and localized render at representative states/widths. Supported-language rendering defects are release blockers, not taste notes; verify only affected scope for LOCAL_CHANGE.
 
 ### Typography
 

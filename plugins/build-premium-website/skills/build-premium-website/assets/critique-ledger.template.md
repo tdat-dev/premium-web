@@ -24,7 +24,7 @@
 | Content truth/specificity |  |  |  |
 | Hierarchy and reading order |  |  |  |
 | Geometry, spacing, and alignment |  |  |  |
-| Typography and copy behavior |  |  |  |
+| Typography and copy behavior; [font language gate](../references/font-language-coverage.md) verdict, role/locale/sample/rendered and fallback evidence |  |  |  |
 | Color and contrast |  |  |  |
 | Media content/crop/loading/fallback |  |  |  |
 | Interaction, motion, and reduced motion |  |  |  |

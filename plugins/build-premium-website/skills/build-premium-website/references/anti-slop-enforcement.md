@@ -300,7 +300,7 @@ Creative scores never compensate for these gates. The positive visual-craft verd
 1. **Truth and rights:** public claims are sourced; asset provenance/rights and required disclosures are known.
 2. **Primary journey:** the main action and essential comprehension work in the rendered product.
 3. **Evidence coverage:** every changed surface and material risk maps to a tested artifact or an explicit open defect.
-4. **Accessibility:** semantics, keyboard, focus, labels, contrast, zoom/reflow, and reduced-motion behavior meet the applicable WCAG 2.2 AA requirements, evidenced by the automated floor and the manual test script in [accessibility-inclusive.md](accessibility-inclusive.md).
+4. **Accessibility and language integrity:** semantics, keyboard, focus, labels, contrast, zoom/reflow, and reduced-motion behavior meet the applicable WCAG 2.2 AA requirements, evidenced by the automated floor and the manual test script in [accessibility-inclusive.md](accessibility-inclusive.md). The supported target-language rendering floor in [font-language-coverage.md](font-language-coverage.md) must also be met on the affected scope; known material glyph/fallback/shaping/mark/clipping failures are at least P1-N (P0 for truth or primary-journey blockers), and missing required render evidence prevents a production pass.
 5. **Responsive integrity:** content order, controls, crop, overflow, orientation, and breakpoint transitions preserve meaning.
 6. **Runtime resilience:** essential content/actions survive missing media and animation/runtime failure; error/loading/empty states remain understandable where applicable.
 7. **Performance fitness:** the approved budget and delivery strategy are measured in a labeled environment; lab data is not presented as field data.

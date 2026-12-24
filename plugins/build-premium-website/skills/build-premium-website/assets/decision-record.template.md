@@ -85,7 +85,7 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 - Matched reference contact sheet or linked decision matrix (actual region/pixels, evidence type, source publication/access dates, state/viewport, observed mechanism, task fit, adopt/adapt/reject + originality boundary):
 - Structural studies and task/placement trade-off, then 2–3 distinct visual language studies for new/high-freedom/repeated-dissatisfaction work (same content/state; actual render paths, distinct type/material/palette/shape/character, chosen and rejected trade-offs):
 - Grid/alignment/spacing, optical grouping and density target tied to the content:
-- Type roles with representative real or fixture text/data and locale fallback:
+- Type roles with representative real or fixture text/data, target locale/script, actual font resource/variation/weight/style/subset and intended fallback; applicable [language coverage](../references/font-language-coverage.md) evidence:
 - Color roles, shape language and surface/material treatments; actual task/content/brand source, alternative in context, state roles and what each communicates (see color-and-finish when applicable; if contemporary soft requested, record coherent radius hierarchy and fallback for any justified translucency):
 - Domain-specific visual or interaction anchor (no mandatory gimmick):
 - Rejected plausible alternative and concrete trade-off:
