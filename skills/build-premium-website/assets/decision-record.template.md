@@ -79,7 +79,10 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 
 ### Visual direction (substantial visual work; affected subset for local change)
 
-- Actor/task or message, domain artifact and expected first three regions:
+- Actor/trigger/task or message, domain artifact/content relationships, expected first three regions:
+- Entry/context → decision → result/next: where am I / what can I do / what follows; what is deferred, removed or merged and why:
+- Matched reference contact sheet or direct visual links (same-task bar + aspirational principle, note state/viewport mismatches):
+- Structural study A/B and task/placement trade-off, then bounded styled alternatives and reasoned selection (where required; actual render paths):
 - Grid/alignment/spacing, optical grouping and density target tied to the content:
 - Type roles with representative real or fixture text/data and locale fallback:
 - Color roles, shape language and surface/material treatments; what state each communicates:

@@ -50,6 +50,10 @@ Use [visual-direction.md](../references/visual-direction.md), not a source-only 
 
 Independent reviewer, inputs withheld, first read/job, top template-like issues, affected regions, trade-offs, and revised matched evidence:
 
+- Compared reference pixels/regions, salient elements, materially unexplained gap or context-specific alternative per applicable axis:
+- `REFERENCE BAR`: `MET | BELOW | UNVERIFIED` (visual craft, not aesthetic resemblance or an objective human-research claim):
+- Entry → decision → result/recovery matched interaction evidence:
+
 ## Slop sweep (required on every render pass)
 
 Fill every row from the rendered screenshots at each tested width, not from intent or source. `PRESENT` rows become defects below. A row cannot be marked `ABSENT` without naming where you looked.
@@ -145,6 +149,7 @@ Cognitive walkthrough: for each step, the four answers (right goal? control noti
 - `HYBRID CROSS-SURFACE GATE`: `MET | NOT MET | NOT APPLICABLE`
 - Objective production gate: `BLOCKED | NOT PRODUCTION READY | PRODUCTION GATE MET`
 - Creative artifact package complete: `YES | NO`
+- `REFERENCE BAR`: `MET | BELOW | UNVERIFIED` (when visual work applies)
 - `VISUAL DIRECTION`: `ACHIEVED | CLEAN BASELINE | REVISE | UNVERIFIED | NOT APPLICABLE` (advisory; production status unchanged)
 - AI status: `BLOCKED | IMPLEMENTATION INCOMPLETE | NOT PRODUCTION READY | PRODUCTION GATE MET | CREATIVE REVIEW READY`
 - External release decision: `NOT REQUESTED | RELEASE READY WITH ACCEPTED RISKS | RELEASE READY`

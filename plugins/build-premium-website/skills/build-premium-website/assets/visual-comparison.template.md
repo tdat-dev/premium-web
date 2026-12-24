@@ -6,7 +6,7 @@
 - Initial constraints / framework / asset rights:
 - Model/version/effort and token or time budgets; observed differences:
 - Viewport / device scale / browser / locale / zoom:
-- Common reference evidence:
+- Common reference pixels/region evidence (same task + aspirational principle; state/viewport differences):
 - Reviewer / independence / provenance blinded (yes/no, why):
 - Candidate-ID mapping: withheld during review; reveal here afterward.
 
@@ -24,6 +24,7 @@
 | VC-06 Domain expression & detail | | | | |
 | VC-07 Cross-state coherence & finish | | | | |
 
+- A reference bar: MET / BELOW / UNVERIFIED; B reference bar: MET / BELOW / UNVERIFIED; applicable VC reference regions and material gaps/context-specific alternative:
 - Top observed issues and targeted revision:
 - Separate primary journey / truth / permissions / accessibility / responsive / runtime results:
 - Before/after revision evidence (do not overwrite original verdict):

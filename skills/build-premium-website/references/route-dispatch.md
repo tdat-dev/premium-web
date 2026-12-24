@@ -81,6 +81,7 @@ Route gates are subordinate to the anti-slop enforcement status system. A met ro
 LANDING_BRAND GATE: MET | NOT MET | NOT APPLICABLE
 DASHBOARD_PRODUCT GATE: MET | NOT MET | NOT APPLICABLE
 HYBRID CROSS-SURFACE GATE: MET | NOT MET | NOT APPLICABLE
+REFERENCE BAR: MET | BELOW | UNVERIFIED (creative calibration; visual work)
 VISUAL DIRECTION: ACHIEVED | CLEAN BASELINE | REVISE | UNVERIFIED | NOT APPLICABLE (creative advisory)
 OVERALL STATUS: use the exact anti-slop enforcement status
 ```
