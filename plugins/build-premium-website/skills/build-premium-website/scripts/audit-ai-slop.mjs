@@ -7,7 +7,7 @@ import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
-const VERSION = '1.2.0';
+const VERSION = '1.2.1';
 const SUPPORTED = new Set([
   '.html', '.htm', '.css', '.scss', '.sass', '.less',
   '.js', '.jsx', '.mjs', '.cjs', '.ts', '.tsx', '.vue', '.svelte', '.astro',
@@ -332,8 +332,8 @@ function auditFile(source, file, root, findings) {
         id: 'REPEATED_PHRASE',
         file: rel,
         line: null,
-        evidence: repeated.map(([g, n]) => `"${g}" ×${n}`).join('; '),
-        message: 'A phrase repeats across the page. Say each fact once where it matters; repetition reads as generated filler.',
+        evidence: 'Literal text-like source occurrences (co-visibility unverified): ' + repeated.map(([g, n]) => `"${g}" ×${n}`).join('; '),
+        message: 'A phrase repeats in literal markup. Inspect the same rendered view/state before calling it filler. Distinguish duplicated claims or copy from consistent navigation, TOC/return labels, repeated comparisons, separate responsive variants and mutually exclusive views in one source file. Merge purposeless repetition; preserve useful consistent labels. This signal does not establish simultaneous visibility.',
         manual_review_required: true,
       });
     }

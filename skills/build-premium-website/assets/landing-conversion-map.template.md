@@ -42,6 +42,14 @@
 | Narrow first view |  |  |  |  |  |
 | Reduced motion/runtime failure |  |  |  |  |  |
 
+## Decision thread (material public flow only; reuse relevant task row)
+
+See [public decision continuity](../references/public-decision-continuity.md). Record from actual render and fixture, not solely intended copy; keep one row per material change/decision.
+
+| Visitor/question | First-read promise | Needed proof/condition | Action and expected result | Actual result, changed-input/return recovery | State/viewport/fixture + evidence level | Fix or limit |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
+
 ## Conversion risks
 
 | Risk | Affected user/action | Coverage row | Severity if failed | Owner |

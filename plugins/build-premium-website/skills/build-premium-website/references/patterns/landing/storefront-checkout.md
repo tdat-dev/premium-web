@@ -61,6 +61,8 @@ Average documented cart abandonment is about 70%. Excluding people who were only
 - Phone, email, or address requested without a stated reason. `P2`.
 - Search icon only, no visible field, on a catalog site. `P2`.
 
+For a materially changed public path, use the linked [public decision thread](../../public-decision-continuity.md) in the existing task/coverage row; compare expectation, actual result, changed input and recovery in the same fixture. Do not add unrelated features just to satisfy a pattern example.
+
 ## Coverage additions
 
 - [ ] Product list: filters with multi-select, applied-filter chips, sort, no-results state, slow-loading list.

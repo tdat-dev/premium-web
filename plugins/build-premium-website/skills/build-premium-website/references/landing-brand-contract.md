@@ -67,7 +67,7 @@ motion_or_static_behavior:
 missing_media_behavior:
 ```
 
-Remove or merge a section when it cannot name a distinct job. Do not preserve a centered heading, paragraph, and card grid merely to complete a template rhythm.
+Remove or merge a section when it cannot name a distinct job. Do not preserve a centered heading, paragraph, and card grid merely to complete a template rhythm. For a material public journey use the [public decision continuity check](public-decision-continuity.md) under the existing first-read, claim, section and CTA conditions: identify what each retained section contributes to understanding, evidence, brand recognition or an informed decision; compare visible action hierarchy in the same viewport; then verify actual result and recovery from the visitor’s reasonable expectation. This is a scoped test of the existing conditions, not a separate gate.
 
 ## Media contract
 
@@ -99,7 +99,7 @@ Test applicable behaviors:
 - form labels, validation, submission, success, error, privacy/consent, and duplicate-submit prevention;
 - checkout or commerce price/currency truth, inventory/availability claims, and return from payment failure.
 
-A sticky CTA is allowed only when it does not cover content, duplicate focus confusingly, or compete with a higher-priority action.
+A sticky CTA is allowed only when it does not cover content, duplicate focus confusingly, or compete with a higher-priority action. Repeated destinations are allowed when they serve different scroll positions, stages or modes; they are not evidence of clutter on their own. Evaluate competing emphasis in the same rendered state.
 
 ## Motion and 3D
 

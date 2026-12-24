@@ -113,6 +113,8 @@ A page that serves two quadrants splits into two linked pages.
 - **Content only in screenshots or JS-only tabs**: invisible to search, assistive tech, AI readers. P1-N.
 - **Samples that do not run**: destroys trust in every other page. P1.
 
+For a materially changed public path, use the linked [public decision thread](../../public-decision-continuity.md) in the existing task/coverage row; compare expectation, actual result, changed input and recovery in the same fixture. Do not add unrelated features just to satisfy a pattern example.
+
 ## Coverage additions
 
 - [ ] Each page tagged with one Diátaxis type; mixed pages split

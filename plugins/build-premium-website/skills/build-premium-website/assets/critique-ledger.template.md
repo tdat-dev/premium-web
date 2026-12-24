@@ -47,6 +47,12 @@ See [task-first hierarchy](../references/task-first-hierarchy.md). Declare the t
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 
+## Public decision thread (when material public/commerce/content journey changes)
+
+See [public decision continuity](../references/public-decision-continuity.md). Reference the existing conversion/task row rather than duplicate it. Note first-read promise, necessary proof/condition, action and expected result, observed result after a changed input/return, fixture/viewport and evidence level. Evaluate co-visible actions and distinct section jobs. A local change can extend its existing defect row.
+
+- Decision-thread evidence reference (or scoped finding and after evidence):
+
 ## Selected Atlas findings (optional supplement, not a site-wide checklist)
 
 Choose relevant IDs using [Atlas index](../references/atlas/index.md); one actual failure with related IDs belongs in one row. Existing enforcement severity/status and evidence apply. Local changes may use an existing critique/defect row instead. Record a concrete N/A reason only for an examined feature that does not apply; untested risks remain unverified.
