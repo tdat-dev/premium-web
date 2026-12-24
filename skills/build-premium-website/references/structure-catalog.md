@@ -36,7 +36,7 @@ Structural variety is enforced across runs, not within one page:
 1. Before locking a direction, read `.premium-web/log.json` per [run-log.md](run-log.md).
 2. The chosen macrostructure must differ from the last **3** logged runs (any project). If the brief genuinely demands a repeat, record the collision and justification in the decision record. Silent repeats are a defect.
 3. Additionally differ from the **most recent** run on at least one of: palette family, display-type family, accent-hue band.
-4. Two structures differing only in color and font are the same structure. "Different" means a different hero form, section rhythm, or density profile.
+4. Two structures differing only in color and font are the same structure. "Different" means a different hero form, section rhythm, or density profile. Different names and log categories are not proof: use actual direct rendered silhouettes and content/task relationships in the applicable [visual convergence review](visual-convergence.md). Preserve an explicitly justified task-native structure or same-brand continuity.
 
 ## Component-scope bypass
 

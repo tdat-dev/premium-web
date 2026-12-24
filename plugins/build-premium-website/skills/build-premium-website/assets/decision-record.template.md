@@ -88,6 +88,7 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 - Type roles with representative real or fixture text/data, target locale/script, actual font resource/variation/weight/style/subset and intended fallback; applicable [language coverage](../references/font-language-coverage.md) evidence:
 - Color roles, shape language and surface/material treatments; actual task/content/brand source, alternative in context, state roles and what each communicates (see color-and-finish when applicable; if contemporary soft requested, record coherent radius hierarchy and fallback for any justified translucency):
 - Domain-specific visual or interaction anchor (no mandatory gimmick):
+- Creative lock (scoped [convergence workflow](../references/visual-convergence.md) only): positive focal order, typography, palette/shape/material, media/crop, brand/task invariants; rendered study regions and available matched cross-brief comparison targets:
 - Rejected plausible alternative and concrete trade-off:
 - Existing design context preserved / changed:
 

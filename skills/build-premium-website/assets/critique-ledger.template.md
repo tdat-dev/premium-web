@@ -83,6 +83,7 @@ Independent reviewer, inputs withheld, first read/job, top template-like issues,
 - `REFERENCE BAR`: `MET | BELOW | UNVERIFIED` (visual craft, not aesthetic resemblance or an objective human-research claim):
 - If commissioned for audience appeal: intended audience/context, blind varied review lenses, actual participant feedback if authorized (n/date), aesthetic preference vs observed task results, conflicting reactions and unverified audience validation:
 - Entry → decision → result/recovery matched interaction evidence:
+- Scoped [convergence/fidelity review](../references/visual-convergence.md): independent first visual read (builder pitch withheld), direct native capture/state and reference region, locked decision → visible region/achieved or drift, authorized cross-brief comparison or unavailable, justified continuity/unexplained convergence, targeted correction and matched recapture. Keep the existing VC/reference verdict separate from functional outcomes:
 
 ## Slop sweep (required on every render pass)
 

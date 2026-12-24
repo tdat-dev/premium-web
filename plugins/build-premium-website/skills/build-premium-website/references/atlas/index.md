@@ -57,6 +57,8 @@ The 14 separate methods: [5 QA methods](qa-methods.vi.md), [3 design-evaluation 
 
 From a checkout, run `node scripts/validate-atlas.mjs` inside the skill directory to verify counts and unique IDs. `node scripts/validate-atlas.mjs --id E18` locates one exact record using a file/line, without emitting full references. A locator result is not an instruction to implement that check. Number gaps (for example F03 or V23) are deliberate source-review merges, not missing rules.
 
+For substantial/open visual direction and repeated aesthetic dissatisfaction, the optional [60 visual symptom shelf](../visual-symptom-shelf.vi.md) and [convergence/fidelity workflow](../visual-convergence.md) provide focused image-based diagnosis. VS01–VS60 are related supplemental labels, **not additional Atlas records**; the 389-record count and method counts above remain unchanged.
+
 ## Evidence and disposition
 
 Record only selected material checks in the scoped [critique ledger](../../assets/critique-ledger.template.md). Use the existing severity/status vocabulary. One observed defect may reference multiple related IDs but counts as one defect. Use one row with a primary ID and related IDs if they share the same failure and remedy. A signal is not a defect until evidence establishes applicable harm; an unverified material risk remains open at its appropriate existing gate. Use `NOT APPLICABLE` only for a specific condition/feature not present, not as a release shortcut. Do not mark untested conditions passed. For exceptions distinguish expected task-dependent use from actual P1-P risk that needs external acceptance under the enforcement contract. Never waive P0/P1-N via an Atlas exception.

@@ -42,4 +42,4 @@ Keep the newest 20 runs; drop older entries when appending.
 
 **Cross-AI fallback.** In a harness without file access, ask the user what the last shipped directions were, apply the rule against their answer, and note the manual step in the readiness package. Do not silently skip diversification.
 
-The log records *choices*, not client-confidential content. If the user objects to a global file, keep a per-project log and note the reduced scope.
+The log records *choices*, not client-confidential content. Its categories only nominate possible collisions, never certify visual distinctness. In scoped [visual convergence review](visual-convergence.md), use actual authorized existing capture comparisons when available; do not add images, private paths or content to the global log, fabricate history, or require new history for a local change. If the user objects to a global file, keep a per-project log and note the reduced scope.
