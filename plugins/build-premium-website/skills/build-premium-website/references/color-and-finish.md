@@ -23,7 +23,7 @@ Choose a purposeful palette and treatment, then record color roles and stable to
 
 ## 2. Inspect the finish at component, page and interaction scale
 
-A few polished controls in isolation do not establish a polished app. Use the existing render captures and VC axes. At least one contextual zoom/crop may expose optical errors invisible in full-page review; return to normal scale to judge reading. Do not turn every item below into a mandatory form, choose the actual changed/risky item and save an observable defect or positive result.
+A few polished controls in isolation do not establish a polished app. Use the existing render captures and VC axes. At least one contextual zoom/crop may expose optical errors invisible in full-page review; return to normal scale to judge reading. Do not turn every item below into a mandatory form, choose the actual changed/risky item and save an observable defect or positive result. For a specifically requested modern softened visual direction use [contemporary soft direction](contemporary-soft-direction.md); no blanket radius caps or obligatory sharp/square appearance.
 
 | Lens | Inspect in rendered context | If generic or unresolved |
 | --- | --- | --- |

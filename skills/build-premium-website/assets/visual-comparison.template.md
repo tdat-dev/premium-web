@@ -29,5 +29,6 @@
 - Separate primary journey / truth / permissions / accessibility / responsive / runtime results:
 - Before/after revision evidence (do not overwrite original verdict):
 - Case-level preference and confidence:
+- Optional audience-fit evaluation: actual intended audience and independent review lenses; SIMULATED/USER-TESTED (n/date/conditions) and separate appearance preferences vs performed task results; disagreements and needed human validation:
 - Limitations, missing evidence, resource use, iterations:
 - Conclusion (no aggregate universal claim; no taste certification):

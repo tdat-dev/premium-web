@@ -86,7 +86,7 @@ Required for `DASHBOARD_PRODUCT` and the product side of `HYBRID`; see `referenc
 - Structural studies and task/placement trade-off, then 2–3 distinct visual language studies for new/high-freedom/repeated-dissatisfaction work (same content/state; actual render paths, distinct type/material/palette/shape/character, chosen and rejected trade-offs):
 - Grid/alignment/spacing, optical grouping and density target tied to the content:
 - Type roles with representative real or fixture text/data and locale fallback:
-- Color roles, shape language and surface/material treatments; actual task/content/brand source, alternative in context, state roles and what each communicates (see color-and-finish when applicable):
+- Color roles, shape language and surface/material treatments; actual task/content/brand source, alternative in context, state roles and what each communicates (see color-and-finish when applicable; if contemporary soft requested, record coherent radius hierarchy and fallback for any justified translucency):
 - Domain-specific visual or interaction anchor (no mandatory gimmick):
 - Rejected plausible alternative and concrete trade-off:
 - Existing design context preserved / changed:

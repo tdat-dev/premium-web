@@ -54,6 +54,7 @@ Independent reviewer, inputs withheld, first read/job, top template-like issues,
 
 - Compared reference pixels/regions (preselected bar), salient elements, distance to target (materially unexplained gap or context-specific alternative) per applicable axis; describe specific needed revision, then recapture same state. If still generic, note reopened study/missing research lane and stop reason:
 - `REFERENCE BAR`: `MET | BELOW | UNVERIFIED` (visual craft, not aesthetic resemblance or an objective human-research claim):
+- If commissioned for audience appeal: intended audience/context, blind varied review lenses, actual participant feedback if authorized (n/date), aesthetic preference vs observed task results, conflicting reactions and unverified audience validation:
 - Entry → decision → result/recovery matched interaction evidence:
 
 ## Slop sweep (required on every render pass)
