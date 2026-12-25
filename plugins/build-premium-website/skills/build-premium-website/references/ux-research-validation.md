@@ -61,6 +61,8 @@ Give a fresh reviewer only what a visitor would have; never the brief, the decis
 - **Tree test:** only the navigation labels as an indented text tree, plus tasks. Ask where they would look. Wrong branches point at labels that do not match the user's words.
 - **Label and icon comprehension:** a list of icons or terms without context; ask what each means. Anything misread gets a text label or a plainer word.
 
+- **Deferred-action discoverability check (when cleanup hides or relocates a relevant action):** give a blind reviewer the actual eligible actor, starting state and goal, not the expected locator, label or route instructions. Record find/start separately from completing the action once started; an instructed control regression cannot establish discoverability. For matched comparisons report raw counts, denominator, eligibility and period, and keep missing data unknown. A simulation remains `SIMULATED`, not a real-user reach or completion rate. [Ralabs confirmation case, July 2026](https://ralabs.org/blog/confirmation-page-ux/) reports changes on both session-level reach and started-upload completion; the different denominators and single vendor context do not establish a universal effect.
+
 Limits to state with every `SIMULATED` result: a model is not the audience. It knows interface conventions, reads every word, has no time pressure, no stakes, and no low-end phone. It finds obvious failures; it cannot prove success. When the simulated result and a real user disagree, the real user wins.
 
 ### Readability check on copy
